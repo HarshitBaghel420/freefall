@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- [workspace]/repo/.venv/bin/python
+rootdir: [workspace]/repo
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 7 items
+
+tests/test_gate_never_laxer_probe.py::test_the_probe_texts_cover_both_paths PASSED [ 14%]
+tests/test_gate_never_laxer_probe.py::test_normalize_for_deny_reads_every_text_as_mains_seven_readings PASSED [ 28%]
+tests/test_gate_never_laxer_probe.py::test_the_gate_is_never_laxer_than_with_mains_readings PASSED [ 42%]
+tests/test_gate_never_laxer_probe.py::test_mains_ref_is_a_main_that_holds_this_gate PASSED [ 57%]
+tests/test_gate_never_laxer_probe.py::test_the_tree_probe_reports_a_laxer_tree[verdict] PASSED [ 71%]
+tests/test_gate_never_laxer_probe.py::test_the_tree_probe_reports_a_laxer_tree[reading] PASSED [ 85%]
+tests/test_gate_never_laxer_probe.py::test_this_tree_is_never_laxer_than_mains_tree PASSED [100%]
+
+============================= slowest 4 durations ==============================
+223.33s call     tests/test_gate_never_laxer_probe.py::test_normalize_for_deny_reads_every_text_as_mains_seven_readings
+52.53s call     tests/test_gate_never_laxer_probe.py::test_the_gate_is_never_laxer_than_with_mains_readings
+35.54s call     tests/test_gate_never_laxer_probe.py::test_this_tree_is_never_laxer_than_mains_tree
+17.84s call     tests/test_gate_never_laxer_probe.py::test_the_tree_probe_reports_a_laxer_tree[reading]
+======================== 7 passed in 356.19s (0:05:56) =========================

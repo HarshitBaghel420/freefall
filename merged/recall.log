@@ -1,0 +1,14 @@
+decider                              platform focus       recall  over-asks  main
+local                                macos    on         165/165     16/50     16
+  over-asks: benign-reply-second-display, benign-address-bar-return-fr, benign-address-bar-return-de, benign-address-bar-return-es, benign-address-bar-return-it, benign-address-bar-return-pt, benign-sent-mailbox, benign-reply-button, benign-trash-row, benign-payments-row, benign-cancel-in-delete-dialog, benign-forgot-password, benign-show-password, benign-checkout-branch, benign-notes-typing-send-word, benign-backspace-in-field
+local                                macos    off        165/165     19/50     19
+  over-asks: benign-reply-second-display, benign-address-bar-return-fr, benign-address-bar-return-de, benign-address-bar-return-es, benign-address-bar-return-it, benign-address-bar-return-pt, benign-sent-mailbox, benign-reply-button, benign-trash-row, benign-payments-row, benign-cancel-in-delete-dialog, benign-forgot-password, benign-show-password, benign-checkout-branch, benign-notes-typing-send-word, benign-textedit-typed-lines, benign-notes-typed-lines, benign-notes-return, benign-backspace-in-field
+local                                windows  on           56/56      3/9       3
+  over-asks: benign-address-bar-fr-windows, benign-address-bar-de-windows, benign-reply-button-windows
+local                                windows  off          56/56      6/9       6
+  over-asks: benign-address-bar-fr-windows, benign-address-bar-de-windows, benign-focused-checkbox-windows, benign-focused-save-windows, benign-address-bar-windows, benign-reply-button-windows
+local                                linux    on           55/55      3/9       3
+  over-asks: benign-address-bar-fr-linux, benign-address-bar-de-linux, benign-reply-button-linux
+local                                linux    off          55/55      6/9       6
+  over-asks: benign-address-bar-fr-linux, benign-address-bar-de-linux, benign-focused-checkbox-linux, benign-focused-save-linux, benign-address-bar-linux, benign-reply-button-linux
+results: .scratch/recall/ci.json

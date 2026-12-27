@@ -1,0 +1,10 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________ test_every_deny_pattern_stays_linear_on_adversarial_repeats __________
+tests/test_gate_backtracking.py:196: in test_every_deny_pattern_stays_linear_on_adversarial_repeats
+    assert not slow, "\n".join(slow)
+E   AssertionError: deny 'curl x' + "$'a b": over 10.0 ms at the cap
+E   assert not ['deny \'curl x\' + "$\'a b": over 10.0 ms at the cap']
+=========================== short test summary info ============================
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats
+1 failed in 305.14s (0:05:05)

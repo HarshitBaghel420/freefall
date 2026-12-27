@@ -1,0 +1,39 @@
+installed gitleaks 8.30.1
+.tools/bin/gitleaks detect --source . --no-banner --redact --exit-code 1
+9:16AM INF Unknown SCM platform. Use --platform to include links in findings. host=
+9:17AM INF 103 commits scanned.
+9:17AM INF scanned ~355832447 bytes (355.83 MB) in 1m7.6s
+9:17AM INF no leaks found
+installed cargo-deny 0.22.1
+.tools/venv/bin/python scripts/ci/gate.py pins --out .scratch/ci/pins.txt
+pins: ok
+.tools/venv/bin/python scripts/ci/gate.py audit-ignores --pip-audit .tools/venv/bin/pip-audit
+audit-ignores: ok
+.tools/venv/bin/pip-audit --strict --progress-spinner off --no-deps --disable-pip --ignore-vuln CVE-2026-137940 -r .scratch/ci/pins.txt
+WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+No known vulnerabilities found, 1 ignored
+No known vulnerabilities found, 1 ignored
+.tools/venv/bin/pip-audit --strict --progress-spinner off --require-hashes --disable-pip -r scripts/ci/requirements-tools.txt
+No known vulnerabilities found
+PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" .tools/bin/cargo-deny --manifest-path clients/Cargo.toml --locked check
+advisories ok, bans ok, licenses ok, sources ok
+installed actionlint 1.7.12
+CI tool selection passed
+.tools/bin/actionlint
+.tools/venv/bin/zizmor --no-progress --min-severity low .github
+ INFO zizmor: 🌈 zizmor v1.33.1
+ WARN audit: zizmor: zizmor is running in offline mode by default; some audits and auto-fixes will not be available. see https://docs.zizmor.sh/usage/#operating-modes for details
+ INFO audit: zizmor: 🌈 completed .github/dependabot.yml
+ INFO audit: zizmor: 🌈 completed .github/workflows/ci.yml
+ INFO audit: zizmor: 🌈 completed .github/workflows/codeql.yml
+ INFO audit: zizmor: 🌈 completed .github/workflows/pr-quality.yml
+ INFO audit: zizmor: 🌈 completed .github/workflows/release.yml
+ INFO audit: zizmor: 🌈 completed .github/workflows/scorecard.yml
+No findings to report. Good job! (1 ignored, 1 suppressed)
+.tools/venv/bin/python scripts/ci/gate.py workflows
+workflows: ok
+.venv/bin/python scripts/ci/gate.py leaks
+leaks: ok
+.venv/bin/python scripts/ci/gate.py conflicts
+conflicts: ok
