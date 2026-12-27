@@ -466,6 +466,8 @@ class Panel(Popover):
 
     def busy(self, active: bool) -> None:
         self.update_actions(active, self.recording is not None, self.demo)
+        if self.mode == "drive":
+            self.hint.setText("Sensitive steps still ask. Esc twice stops." if active else MODES["drive"][1])
         self.companion.active = active
         self.companion.set_passive(active and self.mode == "drive" and self.recording is None)
         self.set_status("Thinking" if active else "Ready")

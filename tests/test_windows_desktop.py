@@ -25,43 +25,14 @@ def test_desktop_modes():
     assert Request("hi", provider="ollama:model", mode="background", target="notepad").target == "notepad"
 
 
-@pytest.mark.skipif(sys.platform != "win32", reason="Windows Store")
-def test_windows_store_codex_discovery(tmp_path, monkeypatch):
-    import subprocess
-    from types import SimpleNamespace
-
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows CLI preflight")
+def test_desktop_requires_trusted_codex(monkeypatch):
     from freefall.providers import chatgpt
 
-    signed = tmp_path / "store" / "codex.exe"
-    signed.parent.mkdir()
-    signed.touch()
-    shadow = tmp_path / "codex.exe"
-    shadow.touch()
-    monkeypatch.setattr(chatgpt, "_verified_store_cli", None)
-    monkeypatch.setattr(chatgpt, "_windows_system_dir", lambda: str(tmp_path / "System32"))
-    monkeypatch.delenv("FREEFALL_CODEX_BIN", raising=False)
-    monkeypatch.setenv("PATH", str(tmp_path))
-
-    def verify(argv, **options):
-        assert Path(argv[0]).is_absolute()
-        assert "-NoProfile" in argv
-        assert "Get-AuthenticodeSignature" in argv[-1]
-        assert "Get-AppxPackage" in argv[-1]
-        assert options["check"] and "OPENAI_API_KEY" not in options["env"]
-        return SimpleNamespace(stdout=str(signed).encode())
-
-    def unavailable(*args, **kwargs):
-        raise subprocess.CalledProcessError(1, "signature check")
-
-    monkeypatch.setattr(subprocess, "run", unavailable)
-    assert chatgpt.find_codex() is None
-    monkeypatch.setattr(subprocess, "run", verify)
-    assert chatgpt.find_codex() == str(signed)
-    assert chatgpt.trusted_executable(shadow) is None
-    assert chatgpt.find_codex(env={"FREEFALL_CODEX_BIN": str(shadow)}) is None
-    assert chatgpt.find_codex(env={"FREEFALL_CODEX_BIN": str(signed)}) == str(signed)
-    env = chatgpt.child_env(str(signed), {"OPENAI_API_KEY": "dummy", "USERPROFILE": str(tmp_path)})
-    assert env["USERPROFILE"] == str(tmp_path) and "OPENAI_API_KEY" not in env
+    monkeypatch.setattr(chatgpt, "find_codex", lambda cfg: None)
+    request = Request("hi", provider="chatgpt:", mode="drive")
+    with pytest.raises(ValueError, match="trusted Codex CLI"):
+        asyncio.run(run_client(__file__, request, request.config(), lambda *_: None))
 
 
 def test_companion_maps_cropped_frame():

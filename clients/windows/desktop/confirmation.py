@@ -52,11 +52,12 @@ class Confirmation(QDialog):
     countdown = Signal(int)
 
     def __init__(self, text: str, anchor: QPoint, dark=False, seconds=60):
-        super().__init__(None, Qt.Tool | Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint)
+        # Showing without activation alone still lets a click steal Start's focus.
+        super().__init__(None, Qt.Tool | Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus)
         self.setWindowTitle("Confirm action")
         self.setAttribute(Qt.WA_TranslucentBackground)
         self.setAttribute(Qt.WA_ShowWithoutActivating)
-        self.setAccessibleDescription("Select Now to approve. This request expires when the countdown ends.")
+        self.setAccessibleDescription("Allow once approves this action only. Expiry cancels it.")
         self._seconds = max(0, seconds)
         self._deadline = time.monotonic() + self._seconds
         screen = QGuiApplication.screenAt(anchor) or QGuiApplication.primaryScreen()
@@ -95,7 +96,7 @@ class Confirmation(QDialog):
         row.setSpacing(8)
         self._ring = _Countdown(ink, dark)
         row.addWidget(self._ring)
-        row.addWidget(self._summary(text, min(360, bounds.width() - 260), bounds.height() // 3))
+        row.addWidget(self._summary(text, min(360, bounds.width() - 303), bounds.height() // 3))
         self._expiry = QLabel()
         self._expiry.setObjectName("expiry")
         self._expiry.setMinimumWidth(39)
@@ -105,9 +106,12 @@ class Confirmation(QDialog):
         divider.setObjectName("divider")
         divider.setFixedSize(1, 18)
         row.addWidget(divider)
-        for label, width, slot in (("Cancel", 59, self.reject), ("Now", 43, self._approve)):
+        for name, label, width, slot in (
+            ("cancel", "Cancel", 59, self.reject),
+            ("now", "Allow once", 86, self._approve),
+        ):
             button = QPushButton(label)
-            button.setObjectName(label.lower())
+            button.setObjectName(name)
             button.setAutoDefault(False)
             button.setFixedSize(width, 22)
             button.setCursor(Qt.PointingHandCursor)

@@ -80,7 +80,9 @@ def test_drive_passes_clicks_through_companion(ui):
     ui.prefs.setValue("provider", "ollama:model")
     ui.refresh()
     ui.choose("drive")
+    idle_hint = ui.hint.text()
     ui.busy(True)
+    assert "Sensitive steps still ask" in ui.hint.text()
     buddy = ui.companion
     for point in (ui.screen().geometry().center(), ui.screen().geometry().bottomRight()):
         buddy.point(point)
@@ -89,6 +91,7 @@ def test_drive_passes_clicks_through_companion(ui):
         assert buddy.isVisible()
         assert buddy.windowFlags() & Qt.WindowTransparentForInput
     ui.busy(False)
+    assert ui.hint.text() == idle_hint
     assert not buddy.windowFlags() & Qt.WindowTransparentForInput
     buddy.hide()
     ui.busy(True)
@@ -186,12 +189,15 @@ def test_model_changed_in_another_panel_requires_resubmission(ui):
 
 @pytest.mark.parametrize("action,seconds,accepted", [("cancel", 60, False), ("now", 0, False), ("now", 60, True)])
 def test_explicit_approval(ui, action, seconds, accepted):
+    from PySide6.QtCore import Qt
     from PySide6.QtWidgets import QPushButton
     from clients.windows.desktop.confirmation import Confirmation
 
     dialog = Confirmation("Press Search", ui.companion.anchor(), dark=ui.dark, seconds=seconds)
     dialog.show()
+    assert dialog.windowFlags() & Qt.WindowDoesNotAcceptFocus
     assert not dialog.result()
+    assert dialog.findChild(QPushButton, "now").text() == "Allow once"
     dialog.findChild(QPushButton, action).click()
     assert bool(dialog.result()) is accepted
     assert not dialog.isVisible()

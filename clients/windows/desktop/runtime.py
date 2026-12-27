@@ -94,11 +94,17 @@ class DesktopSession(Session):
         super().__init__(*args, **kwargs)
         self.spec = request_spec
         self.notify = notify
+        self._submitted = False
+        self._drive_task = None
         self.microphone = None
         self.memory = self.spec.memory[:4000]
         self.routines = routines.catalog({"routines": json.loads(self.spec.saved)})
 
     async def create(self, data):
+        # The one-run dialog covers routine steps only. A connection must
+        # never inherit a general "confirmations off" preference.
+        if self.spec.mode == "drive":
+            data["confirmations"] = True
         if self.owner and self.spec.target:
             data["capabilities"] = [*data.get("capabilities", []), "routines"]
         await super().create(data)
@@ -209,11 +215,41 @@ class DesktopSession(Session):
         if kind == 3 and payload:
             self.notify("audio", payload)
 
+    @property
+    def drive_navigation(self) -> bool:
+        return (
+            self._drive_task is not None
+            and self.current == self._drive_task
+            and self.owner
+            and self.consent
+            and self.mode == "drive"
+            and not self.stopping
+            and not self.closing
+        )
+
     async def receive(self, msg):
-        if self.spec.live and isinstance(msg, str) and json.loads(msg)["type"] == "input.text.append":
-            # The native client sends its initial request only after consent.
-            self.microphone = asyncio.create_task(self.conversation())
-            return
+        if isinstance(msg, str):
+            event = json.loads(msg)
+            if event["type"] == "input.text.append":
+                # The native launcher sends exactly one task after its dialog.
+                if self.spec.live:
+                    self.microphone = asyncio.create_task(self.conversation())
+                    return
+                if self.spec.mode == "drive":
+                    first = not self._submitted and self.current is None
+                    self._submitted = True
+                    self._drive_task = None
+                    data = event["data"]
+                    if (
+                        first
+                        and self.owner
+                        and self.consent
+                        and self.mode == "drive"
+                        and data == {"text": self.spec.text}
+                    ):
+                        await super().receive(msg)
+                        self._drive_task = self.current
+                        return
         await super().receive(msg)
 
     async def conversation(self):
@@ -240,10 +276,9 @@ async def run_client(binary, request, cfg, notify):
         raise ValueError("The selected planner changed. Pick a model again before sharing your screen.")
     binary = Path(binary).resolve(strict=True)
     if os.name == "nt" and split_spec(request.provider)[0] in {"chatgpt", "codex"}:
-        # Windows may need several seconds to check the Store signature.
         # Finish before the native client's five-second session handshake.
         if not await asyncio.to_thread(chatgpt.find_codex, cfg):
-            raise ValueError(chatgpt.WINDOWS_INSTALL_HINT)
+            raise ValueError(chatgpt.INSTALL_HINT)
     token = secrets.token_hex(32)
     hub = Hub(cfg, owner_token=token)
     hub.session_factory = partial(DesktopSession, request_spec=request, notify=notify)

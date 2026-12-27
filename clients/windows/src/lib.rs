@@ -121,10 +121,19 @@ fn desktop(args: &[String]) -> Result<(), String> {
     };
     win::init()?;
     let binding = a.private.as_deref().map(win::find_target).transpose()?;
-    let backends = win::backends(binding, mode == Mode::Background)?;
+    let task = if mode == Mode::Drive && binding.is_none() {
+        a.text.as_deref()
+    } else {
+        None
+    };
+    let backends = win::desktop_backends(binding, mode == Mode::Background, task)?;
     let monitor = win::monitor::Monitor::start()?;
     let action = match mode {
-        Mode::Drive => "Drive will control your real mouse and keyboard.",
+        Mode::Drive => {
+            "Drive will control your mouse and keyboard for this task only.\n\n\
+             Allow routine navigation and short words from your task in verified Start search or Notepad fields.\n\n\
+             Submitting, sensitive actions and unverified fields still ask separately."
+        }
         Mode::Background => "Background will act inside the selected app.",
         Mode::Guide => "Guide will explain and point without acting.",
         Mode::DryRun => "Dry run will preview actions without posting input.",

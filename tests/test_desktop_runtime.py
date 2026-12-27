@@ -9,6 +9,123 @@ import pytest
 from clients.windows.desktop.runtime import DesktopSession, Request
 
 
+def test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time(tmp_path, monkeypatch):
+    from brain_host import as_brain_host
+
+    from freefall.commands import parse_line
+    from freefall.decide.local import LocalDecider
+    from freefall.server.dispatch import WireGate
+
+    as_brain_host(monkeypatch, "windows")
+
+    async def check():
+        spec = Request("Send an email", provider="ollama:vision", mode="drive")
+        cfg = spec.config()
+        cfg.data_dir = str(tmp_path)
+        prompts = []
+
+        def notify(kind, value):
+            if kind == "confirm":
+                summary, reply, _ = value
+                prompts.append(summary)
+                reply.set_result(True)
+
+        s = DesktopSession(cfg, request_spec=spec, notify=notify)
+        s.mode, s.platform = "drive", "windows"
+        s.owner = s.consent = True
+        s.modes = {"drive"}
+        gate = WireGate(s, LocalDecider())
+        s.cmd_id = "test"
+
+        async def plan(*args, **kwargs):
+            # Exercise the real task activation without calling a planner.
+            return None
+
+        monkeypatch.setattr(s, "plan", plan)
+
+        async def step(line):
+            return await gate.check(parse_line(line), context="Task: Send an email")
+
+        try:
+            await s.receive(json.dumps({"type": "input.text.append", "data": {"text": spec.text}}))
+            for line in ("press win", "press win+s", "press ctrl+esc", "press tab"):
+                assert (await step(line)).action == "allow"
+            assert prompts == []
+            for line in ("press ctrl+return", "press ctrl+return", "press ctrl+delete", "press ctrl+w"):
+                assert (await step(line)).confirmed
+            assert len(prompts) == 4
+            s.current += 1
+            assert (await step("press win")).confirmed
+        finally:
+            await s.close()
+
+    asyncio.run(check())
+
+
+def test_drive_task_approval_expires_and_never_approves_a_sensitive_step(tmp_path, monkeypatch):
+    from brain_host import as_brain_host
+
+    from freefall.commands import parse_line
+    from freefall.decide.local import LocalDecider
+    from freefall.server.dispatch import WireGate
+
+    as_brain_host(monkeypatch, "windows")
+
+    async def check():
+        spec = Request("Send an email", provider="ollama:vision", mode="drive")
+        cfg = spec.config()
+        cfg.data_dir = str(tmp_path)
+        s = DesktopSession(cfg, request_spec=spec, notify=lambda *_: None)
+        s.platform, s.mode, s.modes = "windows", "drive", {"drive"}
+        s.consent = s.owner = True
+        gate = WireGate(s, LocalDecider())
+        step = parse_line("press win")
+
+        async def assess(cmd):
+            return (await gate.assess(parse_line(cmd), context="Task: Send an email")).action
+
+        async def plan(*args, **kwargs):
+            return None
+
+        monkeypatch.setattr(s, "plan", plan)
+        try:
+            assert await assess("press win") == "confirm"
+            event = json.dumps({"type": "input.text.append", "data": {"text": spec.text}})
+            await s.receive(event)
+            assert await assess("press win") == "allow"
+            for line in (
+                "press win+r",
+                "press ctrl+return",
+                "press ctrl+delete",
+                "press alt+f4",
+                "press return",
+                'type "my password"',
+                "click 12 19",
+            ):
+                assert await assess(line) == "confirm", line
+            assert await assess('type "rm -rf /"') == "deny"
+            for key, value in (("mode", "background"), ("consent", False), ("owner", False), ("stopping", True)):
+                original = getattr(s, key)
+                setattr(s, key, value)
+                assert await assess("press win") == "confirm", key
+                setattr(s, key, original)
+            assert (await gate.assess(step, context=spec.text, held=["control"])).action == "confirm"
+            assert (await gate.assess(step, context=spec.text, allow_fast=False)).action == "confirm"
+            s.state["held"] = ["alt"]
+            assert await assess("press win") == "confirm"
+            s.state["held"] = []
+            assert (await gate.assess(step, context=spec.text, under="Pay now")).action == "confirm"
+            focus = [{"role": "button", "title": "Send"}]
+            assert (await gate.assess(step, context=spec.text, focus=focus)).action == "confirm"
+            await s.job
+            await s.receive(event)
+            assert await assess("press win") == "confirm"
+        finally:
+            await s.close()
+
+    asyncio.run(check())
+
+
 def test_invalid_desktop_request_ends_capture():
     async def check():
         spec = Request("hi")
