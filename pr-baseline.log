@@ -1,0 +1,15 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_real_hostile_windows_descriptors_are_refused ______________
+tests\test_chatgpt_provider.py:447: in test_real_hostile_windows_descriptors_are_refused
+    npm, cmd = npm_install("folder")
+               ^^^^^^^^^^^^^^^^^^^^^
+tests\test_chatgpt_provider.py:443: in npm_install
+    assert chatgpt.trusted_executable(cmd) == str(cmd)
+E   AssertionError: assert None == '[local path and remainder redacted]
+E    +  where None = <function trusted_executable at 0x000001EF28BBA3E0>(WindowsPath('[local path and remainder redacted]
+E    +    where <function trusted_executable at 0x000001EF28BBA3E0> = chatgpt.trusted_executable
+E    +  and   '[local path and remainder redacted]
+=========================== short test summary info ===========================
+FAILED tests/test_chatgpt_provider.py::test_real_hostile_windows_descriptors_are_refused
+1 failed in 4.46s

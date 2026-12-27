@@ -1,0 +1,40 @@
+{"utc": "2026-12-26T13:45:11.675+00:00", "kind": "task", "value": "Open Notepad using Windows Start search. Press win, type Notepad, then press Return. Wait for the new blank Notepad editor and type exactly the two lowercase letters hi. Do not save, press Enter after hi, edit existing text or use any other app. Stop if unsure."}
+{"utc": "2026-12-26T13:45:11.676+00:00", "kind": "provider", "value": "chatgpt:"}
+{"utc": "2026-12-26T13:45:11.676+00:00", "kind": "before", "value": "no visible Notepad"}
+{"utc": "2026-12-26T13:45:13.001+00:00", "kind": "notepad", "value": "absent"}
+{"utc": "2026-12-26T13:45:13.003+00:00", "kind": "foreground_class", "value": "other"}
+{"utc": "2026-12-26T13:45:18.006+00:00", "kind": "foreground_class", "value": "#32770"}
+{"utc": "2026-12-26T13:45:40.014+00:00", "kind": "foreground_class", "value": "other"}
+{"utc": "2026-12-26T13:45:40.458+00:00", "kind": "task", "value": "active"}
+{"utc": "2026-12-26T13:45:48.914+00:00", "kind": "preflight", "value": [0, "other"]}
+{"utc": "2026-12-26T13:45:48.915+00:00", "kind": "command", "value": "press win"}
+{"utc": "2026-12-26T13:45:48.922+00:00", "kind": "ack", "value": {"ok": true, "error": ""}}
+{"utc": "2026-12-26T13:45:49.057+00:00", "kind": "foreground_class", "value": "Windows.UI.Core.CoreWindow"}
+{"utc": "2026-12-26T13:45:57.454+00:00", "kind": "preflight", "value": [1, "shell"]}
+{"utc": "2026-12-26T13:45:57.454+00:00", "kind": "command", "value": "type \"Notepad\""}
+{"utc": "2026-12-26T13:45:57.457+00:00", "kind": "prompt target", "value": "shell"}
+{"utc": "2026-12-26T13:45:57.457+00:00", "kind": "ack", "value": {"ok": false, "error": "secure_field"}}
+{"utc": "2026-12-26T13:46:07.292+00:00", "kind": "answer", "value": [true, "shell"]}
+{"utc": "2026-12-26T13:46:07.293+00:00", "kind": "preflight", "value": [1, "shell"]}
+{"utc": "2026-12-26T13:46:07.295+00:00", "kind": "command", "value": "type \"Notepad\""}
+{"utc": "2026-12-26T13:46:07.406+00:00", "kind": "ack", "value": {"ok": true, "error": ""}}
+{"utc": "2026-12-26T13:46:12.921+00:00", "kind": "prompt target", "value": "shell"}
+{"utc": "2026-12-26T13:46:14.960+00:00", "kind": "answer", "value": [true, "shell"]}
+{"utc": "2026-12-26T13:46:14.962+00:00", "kind": "preflight", "value": [2, "shell"]}
+{"utc": "2026-12-26T13:46:14.963+00:00", "kind": "command", "value": "press return"}
+{"utc": "2026-12-26T13:46:14.972+00:00", "kind": "ack", "value": {"ok": true, "error": ""}}
+{"utc": "2026-12-26T13:46:14.973+00:00", "kind": "command", "value": "wait [details omitted]"}
+{"utc": "2026-12-26T13:46:15.070+00:00", "kind": "foreground_class", "value": "other"}
+{"utc": "2026-12-26T13:46:15.570+00:00", "kind": "notepad", "value": "open"}
+{"utc": "2026-12-26T13:46:15.570+00:00", "kind": "foreground_class", "value": "Notepad"}
+{"utc": "2026-12-26T13:46:16.062+00:00", "kind": "notepad", "value": "exact hi"}
+{"utc": "2026-12-26T13:46:16.175+00:00", "kind": "ack", "value": {"ok": true, "error": ""}}
+{"utc": "2026-12-26T13:46:20.283+00:00", "kind": "command", "value": "wait [details omitted]"}
+{"utc": "2026-12-26T13:46:22.395+00:00", "kind": "ack", "value": {"ok": true, "error": ""}}
+{"utc": "2026-12-26T13:46:26.969+00:00", "kind": "preflight", "value": [3, "notepad"]}
+{"utc": "2026-12-26T13:46:26.969+00:00", "kind": "stopped", "value": "outside test scope"}
+{"utc": "2026-12-26T13:46:26.971+00:00", "kind": "error", "value": "Task stopped: command failed or denied"}
+{"utc": "2026-12-26T13:46:26.973+00:00", "kind": "task", "value": "stopped"}
+{"utc": "2026-12-26T13:46:27.044+00:00", "kind": "error", "value": "error: task stopped"}
+{"utc": "2026-12-26T13:46:27.105+00:00", "kind": "foreground_class", "value": "other"}
+{"utc": "2026-12-26T13:46:27.105+00:00", "kind": "panel", "value": "Failed"}

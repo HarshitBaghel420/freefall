@@ -1,0 +1,13 @@
+Compiling freefall-pycompat v0.3.1 ([checkout]\clients\brain\pycompat)
+   Compiling freefall-lines v0.3.1 ([checkout]\clients\brain\lines)
+   Compiling freefall-gate v0.3.1 ([checkout]\clients\brain\gate)
+    Finished `release` profile [optimized] target(s) in 37.87s
+     Running tests\backtracking.rs (clients\target\release\deps\backtracking-79ba8d75177f104e.exe)
+
+running 3 tests
+test the_growth_check_still_catches_a_quadratic_search ... ok
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+test every_deny_pattern_stays_linear_on_adversarial_repeats has been running for over 60 seconds
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 394.99s

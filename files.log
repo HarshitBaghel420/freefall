@@ -1,0 +1,6 @@
+PASS create and reopen
+PASS remove one entry while retaining the other
+PASS remove last entry and check file removal
+PASS preserve malformed file
+PASS sibling control bytes unchanged
+PASS temporary directory cleaned

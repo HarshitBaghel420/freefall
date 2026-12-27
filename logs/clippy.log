@@ -1,0 +1,8 @@
+Checking freefall-pycompat v0.3.1 ([checkout]\clients\brain\pycompat)
+    Checking freefall-protocol v0.3.1 ([checkout]\clients\protocol)
+    Checking freefall-lines v0.3.1 ([checkout]\clients\brain\lines)
+    Checking freefall-gate v0.3.1 ([checkout]\clients\brain\gate)
+    Checking freefall-client-core v0.3.1 ([checkout]\clients\core)
+    Checking freefall-windows v0.3.1 ([checkout]\clients\windows)
+    Checking freefall-linux v0.3.1 ([checkout]\clients\linux)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.20s

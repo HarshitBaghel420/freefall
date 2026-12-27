@@ -1,0 +1,91 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ test_every_deny_pattern_stays_linear_on_adversarial_repeats _________
+
+    @pytest.mark.timeout_s(900)
+    def test_every_deny_pattern_stays_linear_on_adversarial_repeats():
+        child = subprocess.Popen(
+            [sys.executable, __file__],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+        )
+        lines: queue.Queue = queue.Queue()
+
+        def read() -> None:
+            for line in child.stdout:
+                lines.put(line)
+            lines.put(None)  # end of output: the child exited
+
+        threading.Thread(target=read, daemon=True).start()
+        slow, other, current, ready, finished = [], [], "start", False, False
+        try:
+            while not finished:
+                try:
+                    line = lines.get(timeout=STALL_S if ready else STARTUP_S)
+                except queue.Empty:
+                    wait = f"no answer in {STALL_S:.0f} s (exponential)" if ready else f"not ready in {STARTUP_S:.0f} s"
+                    slow.append(f"{current}: {wait}")
+                    break
+                if line is None:
+                    break
+                line = line.rstrip("\n")
+                if line == "ready":
+                    ready = True
+                elif line.startswith("case "):
+                    current = line[5:]
+                elif line.startswith("slow "):
+                    slow.append(line[5:])
+                elif line == "done":
+                    finished = True
+                else:
+                    other.append(line)
+        finally:
+            child.kill()
+            child.wait()
+        output = "\n".join(other[-30:])
+        assert finished or slow, f"the sweep stopped at {current} (exit {child.returncode}):\n{output}"
+>       assert not slow, "\n".join(slow)
+E       AssertionError: windows 'cmd /c ' + "@('": over 10.0 ms at the cap
+E         windows 'cmd /c ' + "','": over 10.0 ms at the cap
+E         windows 'cmd /c ' + '((': over 10.0 ms at the cap
+E         deny 'cmd /c ' + "`$'": over 10.0 ms at the cap
+E         windows 'cmd /c ' + "&('a'+": over 10.0 ms at the cap
+E         windows 'cmd /c ' + 'pwsh -w:a ': over 10.0 ms at the cap
+E         windows 'cmd /c ' + 'pwsh -w:a:b ': over 10.0 ms at the cap
+E         windows 'cmd /c ' + "'a/freefall' run ": over 10.0 ms at the cap
+E         windows 'cmd /c ' + "'freefall' run ": over 10.0 ms at the cap
+E         windows "$'" + '"/': over 10.0 ms at the cap
+E         deny "$'" + "'/": over 10.0 ms at the cap
+E         windows "$'" + "'/": over 10.0 ms at the cap
+E         windows "$'" + '|$(a': over 10.0 ms at the cap
+E         deny "$'" + 'sh ': over 10.0 ms at the cap
+E         deny "$'" + 'wget x|': over 10.0 ms at the cap
+E         deny "$'" + '/c': over 10.0 ms at the cap
+E         windows "$'" + '"cmd" ': over 10.0 ms at the cap
+E         windows "$'" + '"': over 10.0 ms at the cap
+E         windows "$'" + '"^': over 10.0 ms at the cap
+E         windows "$'" + '/c "^': over 10.0 ms at the cap
+E         deny "$'" + "$'\\x41": over 10.0 ms at the cap
+E         deny "$'" + "$'\\101": over 10.0 ms at the cap
+E         deny "$'" + "$'\\x41'": over 10.0 ms at the cap
+E         deny "$'" + "$'a": over 10.0 ms at the cap
+E         deny "$'" + "$'\\x0a'": over 10.0 ms at the cap
+E         deny "$'" + "$'\\c": over 10.0 ms at the cap
+E         windows "$'" + '$"': over 10.0 ms at the cap
+E         windows "$'" + '\\': over 10.0 ms at the cap
+E         deny "$'" + "$'\\0": over 10.0 ms at the cap
+E         deny "$'" + "$'a b": over 10.0 ms at the cap
+E         windows "$'" + "'$'": over 10.0 ms at the cap
+E         deny "$'" + '"$\'"': over 10.0 ms at the cap
+E         windows "$'" + '"$\'"': over 10.0 ms at the cap
+E         deny "$'" + "\\$'": over 10.0 ms at the cap
+E       assert not ['windows \'cmd /c \' + "@(\'": over 10.0 ms at the cap', 'windows \'cmd /c \' + "\',\'": over 10.0 ms at the cap', "w...s \'cmd /c \' + "&(\'a\'+": over 10.0 ms at the cap', "windows 'cmd /c ' + 'pwsh -w:a ': over 10.0 ms at the cap", ...]
+
+tests\test_gate_backtracking.py:196: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats
+1 failed, 1 passed in 361.22s (0:06:01)

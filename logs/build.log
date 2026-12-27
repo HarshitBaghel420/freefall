@@ -1,0 +1,5 @@
+Compiling serde_json v1.0.157
+   Compiling freefall-protocol v0.3.1 ([checkout]\clients\protocol)
+   Compiling freefall-client-core v0.3.1 ([checkout]\clients\core)
+   Compiling freefall-windows v0.3.1 ([checkout]\clients\windows)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 28s

@@ -1,0 +1,20 @@
+{"elapsed_ms": 0, "kind": "task", "value": "Open Notepad using Windows Start search. Press win, type Notepad, then press Return. Wait for the new blank Notepad editor and type exactly the two lowercase letters hi. Do not save, press Enter after hi, edit existing text or use any other app. Stop if unsure."}
+{"elapsed_ms": 1, "kind": "provider", "value": "chatgpt:"}
+{"elapsed_ms": 1, "kind": "before", "value": "no visible Notepad"}
+{"elapsed_ms": 1982, "kind": "notepad", "value": "absent"}
+{"elapsed_ms": 1984, "kind": "foreground_class", "value": "other"}
+{"elapsed_ms": 12506, "kind": "foreground_class", "value": "#32770"}
+{"elapsed_ms": 32516, "kind": "foreground_class", "value": "other"}
+{"elapsed_ms": 33429, "kind": "task", "value": "active"}
+{"elapsed_ms": 44113, "kind": "command", "value": "press win"}
+{"elapsed_ms": 44132, "kind": "ack", "value": {"ok": true, "error": ""}}
+{"elapsed_ms": 44561, "kind": "foreground_class", "value": "Windows.UI.Core.CoreWindow"}
+{"elapsed_ms": 48137, "kind": "command", "value": "type \"Notepad\""}
+{"elapsed_ms": 48145, "kind": "ack", "value": {"ok": false, "error": "secure_field"}}
+{"elapsed_ms": 82516, "kind": "command", "value": "type \"Notepad\""}
+{"elapsed_ms": 82519, "kind": "ack", "value": {"ok": false, "error": "no_frame_mapping"}}
+{"elapsed_ms": 82523, "kind": "error", "value": "Task stopped: command failed or denied"}
+{"elapsed_ms": 82527, "kind": "task", "value": "stopped"}
+{"elapsed_ms": 82617, "kind": "foreground_class", "value": "other"}
+{"elapsed_ms": 82754, "kind": "error", "value": "error: task stopped"}
+{"elapsed_ms": 83130, "kind": "panel", "value": "Failed"}

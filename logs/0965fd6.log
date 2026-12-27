@@ -1,0 +1,47 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+_ test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time __
+tests\test_desktop_runtime.py:62: in test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time
+    asyncio.run(check())
+[home]\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+[home]\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[home]\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests\test_desktop_runtime.py:53: in check
+    assert prompts == []
+E   AssertionError: assert ['press win',...ess ctrl+esc'] == []
+E
+E     Left contains 3 more items, first extra item: 'press win'
+E     Use -v to get more diff
+___________________ test_explicit_approval[cancel-60-False] ___________________
+tests\test_desktop_ui.py:198: in test_explicit_approval
+    assert dialog.windowFlags() & Qt.WindowDoesNotAcceptFocus
+E   AssertionError: assert (<WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> & <WindowType.WindowDoesNotAcceptFocus: 2097152>)
+E    +  where <WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> = <built-in method windowFlags of Confirmation object at 0x000002151334FD40>()
+E    +    where <built-in method windowFlags of Confirmation object at 0x000002151334FD40> = <clients.windows.desktop.confirmation.Confirmation(0x215123dc070) at 0x000002151334FD40>.windowFlags
+E    +  and   <WindowType.WindowDoesNotAcceptFocus: 2097152> = <class 'PySide6.QtCore.Qt'>.WindowDoesNotAcceptFocus
+_____________________ test_explicit_approval[now-0-False] _____________________
+tests\test_desktop_ui.py:198: in test_explicit_approval
+    assert dialog.windowFlags() & Qt.WindowDoesNotAcceptFocus
+E   AssertionError: assert (<WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> & <WindowType.WindowDoesNotAcceptFocus: 2097152>)
+E    +  where <WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> = <built-in method windowFlags of Confirmation object at 0x000002151334F780>()
+E    +    where <built-in method windowFlags of Confirmation object at 0x000002151334F780> = <clients.windows.desktop.confirmation.Confirmation(0x215123dcef0) at 0x000002151334F780>.windowFlags
+E    +  and   <WindowType.WindowDoesNotAcceptFocus: 2097152> = <class 'PySide6.QtCore.Qt'>.WindowDoesNotAcceptFocus
+_____________________ test_explicit_approval[now-60-True] _____________________
+tests\test_desktop_ui.py:198: in test_explicit_approval
+    assert dialog.windowFlags() & Qt.WindowDoesNotAcceptFocus
+E   AssertionError: assert (<WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> & <WindowType.WindowDoesNotAcceptFocus: 2097152>)
+E    +  where <WindowType.Window|FramelessWindowHint|WindowStaysOnTopHint|Dialog|Popup|Tool: 264203> = <built-in method windowFlags of Confirmation object at 0x0000021513C0AE40>()
+E    +    where <built-in method windowFlags of Confirmation object at 0x0000021513C0AE40> = <clients.windows.desktop.confirmation.Confirmation(0x215123dcd20) at 0x0000021513C0AE40>.windowFlags
+E    +  and   <WindowType.WindowDoesNotAcceptFocus: 2097152> = <class 'PySide6.QtCore.Qt'>.WindowDoesNotAcceptFocus
+=========================== short test summary info ===========================
+FAILED tests/test_desktop_runtime.py::test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time
+FAILED tests/test_desktop_ui.py::test_explicit_approval[cancel-60-False] - As...
+FAILED tests/test_desktop_ui.py::test_explicit_approval[now-0-False] - Assert...
+FAILED tests/test_desktop_ui.py::test_explicit_approval[now-60-True] - Assert...
+4 failed, 18 deselected in 4.18s
