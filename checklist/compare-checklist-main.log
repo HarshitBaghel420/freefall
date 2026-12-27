@@ -1,0 +1,23 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time __
+tests\test_desktop_runtime.py:62: in test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time
+    asyncio.run(check())
+[python]/asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+[python]/asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[python]/asyncio\base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests\test_desktop_runtime.py:53: in check
+    assert prompts == []
+E   AssertionError: assert ['press win',...ess ctrl+esc'] == []
+E
+E     Left contains 3 more items, first extra item: 'press win'
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_desktop_runtime.py::test_drive_task_approval_covers_start_but_sensitive_actions_ask_every_time
+1 failed in 6.73s
