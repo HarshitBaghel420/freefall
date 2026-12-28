@@ -284,12 +284,25 @@ pub fn task_words(task: &str, text: &str) -> bool {
     })
 }
 
+pub fn start_search_target(after_start: bool, image: &str) -> bool {
+    after_start && is_start_image(image)
+}
+
+// Require a local, drive-rooted path. A matching suffix under another
+// directory or a network share is not a system installation.
+fn drive_relative_parts(path: &str) -> Option<Vec<&str>> {
+    let mut parts = path.split(['\\', '/']);
+    let [letter, b':'] = parts.next()?.as_bytes() else {
+        return None;
+    };
+    letter.is_ascii_alphabetic().then(|| parts.collect())
+}
+
 pub fn notepad_image(path: &str) -> bool {
     let path = path.to_ascii_lowercase();
-    let parts: Vec<_> = path.split('\\').collect();
-    match parts.as_slice() {
-        ["c:", "windows", "system32", "notepad.exe"] => true,
-        ["c:", "program files", "windowsapps", package, "notepad", "notepad.exe"] => {
+    match drive_relative_parts(&path).as_deref() {
+        Some(["windows", "system32", "notepad.exe"]) => true,
+        Some(["program files", "windowsapps", package, "notepad", "notepad.exe"]) => {
             package.starts_with("microsoft.windowsnotepad_") && package.ends_with("__8wekyb3d8bbwe")
         }
         _ => false,
@@ -301,16 +314,12 @@ pub fn notepad_image(path: &str) -> bool {
 /// its package folder under Windows\SystemApps: a program of the same name
 /// anywhere else is not Start.
 pub fn is_start_image(path: &str) -> bool {
-    let parts: Vec<String> = path.split(['\\', '/']).map(str::to_ascii_lowercase).collect();
-    let [.., windows, system_apps, _package, name] = parts.as_slice() else {
-        return false;
-    };
-    windows == "windows"
-        && system_apps == "systemapps"
-        && matches!(
-            name.as_str(),
-            "searchhost.exe" | "searchapp.exe" | "startmenuexperiencehost.exe"
-        )
+    let path = path.to_ascii_lowercase();
+    matches!(
+        drive_relative_parts(&path).as_deref(),
+        Some(["windows", "systemapps", package, "searchhost.exe" | "searchapp.exe" | "startmenuexperiencehost.exe"])
+            if !matches!(*package, "" | "." | "..")
+    )
 }
 
 /// What drive mode checks before each typed character after the first
@@ -1345,6 +1354,41 @@ mod tests {
         assert!(!task_words("a@b", "a@b"));
         assert!(!task_words("1234", "1234"));
         assert!(!task_words(&"a".repeat(65), &"a".repeat(65)));
+    }
+
+    #[test]
+    fn verified_typing_accepts_system_notepad_on_other_drives() {
+        assert!(notepad_image(r"D:\Windows\System32\Notepad.exe"));
+    }
+
+    #[test]
+    fn verified_typing_accepts_store_notepad_on_other_drives() {
+        assert!(notepad_image(
+            r"e:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.1.0.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe"
+        ));
+    }
+
+    #[test]
+    fn verified_typing_accepts_search_only_after_start_on_other_drives() {
+        let image = r"D:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe";
+        assert!(!start_search_target(false, image));
+        assert!(start_search_target(true, image));
+        assert!(start_search_target(true, "z:/WINDOWS/SystemApps/Search/SearchApp.exe"));
+    }
+
+    #[test]
+    fn verified_typing_rejects_lookalike_roots() {
+        assert!(!is_start_image(r"D:\Windows\SystemApps\..\SearchHost.exe"));
+        assert!(!is_start_image(r"D:\Windows\SystemApps\\SearchHost.exe"));
+        for root in [r"1:", r"DD:", r"\\server\share", r"D:\Temp", r"D:\..", "", "é:"] {
+            assert!(!notepad_image(&format!(r"{root}\Windows\System32\Notepad.exe")));
+            let image = format!(r"{root}\Windows\SystemApps\Search\SearchHost.exe");
+            assert!(!start_search_target(true, &image));
+            assert!(!is_start_image(&image));
+        }
+        assert!(!notepad_image(
+            r"D:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.1.0.0_x64__other\Notepad\Notepad.exe"
+        ));
     }
 
     #[test]

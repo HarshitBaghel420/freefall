@@ -474,9 +474,7 @@ impl WinInput {
             return None;
         }
         let image = probe::image_path(pid)?;
-        let search = self.start_key_at.is_some()
-            && image.to_ascii_lowercase().starts_with(r"c:\windows\systemapps\")
-            && keys::is_start_image(&image);
+        let search = keys::start_search_target(self.start_key_at.is_some(), &image);
         if !search
             && !(keys::notepad_image(&image)
                 && class_name(front) == "Notepad"
