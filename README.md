@@ -163,7 +163,7 @@ text provider and defaults for the others. To test just one model, use
 
 ## Windows desktop
 
-From a prepared checkout, double-click **Freefall.cmd**. The desktop preview uses Qt, the Python brain and the native Rust Windows client. It starts a private local connection for each task. The standalone Windows MSI still uses the terminal client.
+From a prepared checkout, double-click **FreefallDesktop.cmd**. The desktop preview uses Qt, the Python brain and the native Rust Windows client. It starts a private local connection for each task. The standalone Windows MSI still uses the terminal client.
 
 For a fresh checkout, install Python 3.11 or later, uv, Rust with the MSVC toolchain and the Visual Studio C++ build tools. From the project directory in PowerShell, run
 
@@ -171,7 +171,7 @@ For a fresh checkout, install Python 3.11 or later, uv, Rust with the MSVC toolc
 uv venv --python 3.13
 uv pip install -e ".[desktop]"
 cargo build --locked --manifest-path clients/Cargo.toml -p freefall-windows --bin freefall-windows
-.\Freefall.cmd
+.\FreefallDesktop.cmd
 ```
 
 Click **Run demo** to preview a scripted task on a simulated screen. The gear opens the menu. Choose **Setup tour** to start from the beginning or **Pick a model** to go straight to model selection. You can also use **Settings → Models** to enter a supported planner, choose the matching vendor under **Key for**, click **Store key**, then **Save**. Stored keys use Windows Credential Manager. Environment variables and local vision models such as `ollama:gemma3` also work.
