@@ -1,0 +1,43 @@
+Compiling freefall-windows v0.3.1 ([local path and remainder redacted]
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 29.28s
+     Running unittests src\lib.rs ([local path and remainder redacted]
+
+running 4 tests
+test keys::tests::verified_typing_accepts_system_notepad_on_other_drives ... FAILED
+test keys::tests::verified_typing_accepts_store_notepad_on_other_drives ... FAILED
+test keys::tests::verified_typing_rejects_lookalike_roots ... FAILED
+test keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives ... FAILED
+
+failures:
+
+---- keys::tests::verified_typing_accepts_system_notepad_on_other_drives stdout ----
+
+thread 'keys::tests::verified_typing_accepts_system_notepad_on_other_drives' (47584) panicked at windows\src\keys.rs:1356:9:
+assertion failed: notepad_image(r"D:\Windows\System32\Notepad.exe")
+
+---- keys::tests::verified_typing_accepts_store_notepad_on_other_drives stdout ----
+
+thread 'keys::tests::verified_typing_accepts_store_notepad_on_other_drives' (42592) panicked at windows\src\keys.rs:1361:9:
+assertion failed: notepad_image(r"e:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.1.0.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe")
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- keys::tests::verified_typing_rejects_lookalike_roots stdout ----
+
+thread 'keys::tests::verified_typing_rejects_lookalike_roots' (49928) panicked at windows\src\keys.rs:1379:13:
+assertion failed: !is_start_image(&image)
+
+---- keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives stdout ----
+
+thread 'keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives' (11936) panicked at windows\src\keys.rs:1370:9:
+assertion failed: start_search_target(true, image)
+
+
+failures:
+    keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives
+    keys::tests::verified_typing_accepts_store_notepad_on_other_drives
+    keys::tests::verified_typing_accepts_system_notepad_on_other_drives
+    keys::tests::verified_typing_rejects_lookalike_roots
+
+test result: FAILED. 0 passed; 4 failed; 0 ignored; 0 measured; 140 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p freefall-windows --lib`

@@ -1,0 +1,7 @@
+Selected output with paths and long command details removed
+E   subprocess.TimeoutExpired: Command '['bash', '-c', 'open -a Safari \'http://127.0.0.1:8080/search.html?q=pancakes\' && for _ in $(s
+E   AssertionError: share my my my my my my my my my my my m
+E   assert (1370887.3543426 - 1370885.3098094) < 1.0
+FAILED submission\tests\test_e2e_suite.py::test_open_url_fails_the_step_when_safari_never_shows_the_page
+FAILED submission\tests\test_share_personal_data_asks.py::test_long_inputs_stay_fast
+2 failed, 1 passed in 100.91s (0:01:40)

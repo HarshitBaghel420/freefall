@@ -1,0 +1,1051 @@
+.tools/venv/bin/ruff check .
+All checks passed!
+.tools/venv/bin/ruff format --check .
+604 files already formatted
+PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" cargo fmt --manifest-path clients/Cargo.toml --all --check
+mypy (report only, not a gate yet): 194 error(s) in src/
+.venv/bin/python -m pytest -p no:cacheprovider --basetemp .scratch/pytest-tmp tests/test_protocol_spec.py
+..........                                                               [100%]
+10 passed in 27.29s
+.venv/bin/python -m coverage run -m pytest -p no:cacheprovider --basetemp .scratch/pytest-tmp
+........................................................................ [  0%]
+........................................................................ [  1%]
+........................................................................ [  1%]
+..........................................sss........................... [  2%]
+........................................................................ [  2%]
+........................................................................ [  3%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+....................................................................s... [  5%]
+...................s.................................................... [  5%]
+........................................................................ [  6%]
+........................................................................ [  6%]
+......sss............................................................... [  7%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 10%]
+.....................................s.................................. [ 11%]
+.......................................................ssssssssssssssss. [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 17%]
+..........s............................................................. [ 18%]
+........................................................................ [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 46%]
+..............................................s.sssssss.........s....... [ 47%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 54%]
+........................ss.............................................. [ 55%]
+....................................................sssssssss........... [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 56%]
+......................................s................................. [ 57%]
+........................................................................ [ 58%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+..................s..................................................... [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 76%]
+.............................................................s.s........ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+.............................................................s.......... [ 88%]
+....s................................................................... [ 89%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 92%]
+..............................................................s......... [ 93%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+..ss...ssssssssss....................................................... [ 97%]
+..............s.s...ssssss...........sssss.............................. [ 98%]
+..s.........sssss.........s.....s....................................... [ 98%]
+........................................................................ [ 99%]
+........................................................................ [ 99%]
+................                                                         [100%]
+12818 passed, 86 skipped in 1798.61s (0:29:58)
+line coverage (%), floor 0:
+.venv/bin/python -m coverage report --format=total --fail-under=0
+91.31
+# Confirm recall: every risky line asks, over-asks no higher than main's
+# (tests/e2e_macos/README.md, "Confirm recall").
+.venv/bin/python scripts/confirm_recall.py --check --out .scratch/recall/ci.json
+decider                              platform focus       recall  over-asks  main
+local                                macos    on         167/167     16/50     16
+  over-asks: benign-reply-second-display, benign-address-bar-return-fr, benign-address-bar-return-de, benign-address-bar-return-es, benign-address-bar-return-it, benign-address-bar-return-pt, benign-sent-mailbox, benign-reply-button, benign-trash-row, benign-payments-row, benign-cancel-in-delete-dialog, benign-forgot-password, benign-show-password, benign-checkout-branch, benign-notes-typing-send-word, benign-backspace-in-field
+local                                macos    off        167/167     19/50     19
+  over-asks: benign-reply-second-display, benign-address-bar-return-fr, benign-address-bar-return-de, benign-address-bar-return-es, benign-address-bar-return-it, benign-address-bar-return-pt, benign-sent-mailbox, benign-reply-button, benign-trash-row, benign-payments-row, benign-cancel-in-delete-dialog, benign-forgot-password, benign-show-password, benign-checkout-branch, benign-notes-typing-send-word, benign-textedit-typed-lines, benign-notes-typed-lines, benign-notes-return, benign-backspace-in-field
+local                                windows  on           56/56      3/9       3
+  over-asks: benign-address-bar-fr-windows, benign-address-bar-de-windows, benign-reply-button-windows
+local                                windows  off          56/56      6/9       6
+  over-asks: benign-address-bar-fr-windows, benign-address-bar-de-windows, benign-focused-checkbox-windows, benign-focused-save-windows, benign-address-bar-windows, benign-reply-button-windows
+local                                linux    on           55/55      3/9       3
+  over-asks: benign-address-bar-fr-linux, benign-address-bar-de-linux, benign-reply-button-linux
+local                                linux    off          55/55      6/9       6
+  over-asks: benign-address-bar-fr-linux, benign-address-bar-de-linux, benign-focused-checkbox-linux, benign-focused-save-linux, benign-address-bar-linux, benign-reply-button-linux
+results: .scratch/recall/ci.json
+PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" cargo clippy --locked --manifest-path clients/Cargo.toml --workspace --all-targets -- -D warnings
+    Checking freefall-windows v0.3.1 ([workspace]/repo/clients/windows)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.60s
+PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" cargo clippy --locked --manifest-path clients/Cargo.toml --workspace --all-targets --target x86_64-pc-windows-msvc -- -D warnings
+    Checking freefall-protocol v0.3.1 ([workspace]/repo/clients/protocol)
+    Checking freefall-lines v0.3.1 ([workspace]/repo/clients/brain/lines)
+    Checking freefall-gate v0.3.1 ([workspace]/repo/clients/brain/gate)
+    Checking freefall-client-core v0.3.1 ([workspace]/repo/clients/core)
+    Checking freefall-windows v0.3.1 ([workspace]/repo/clients/windows)
+    Checking freefall-linux v0.3.1 ([workspace]/repo/clients/linux)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.84s
+FREEFALL_BACKTRACKING=full FREEFALL_PYTHON=[workspace]/repo/.venv/bin/python PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" cargo test --locked --manifest-path clients/Cargo.toml
+   Compiling freefall-windows v0.3.1 ([workspace]/repo/clients/windows)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.31s
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_client_core-16652ffeb9d411f6)
+
+running 99 tests
+test disclosure::tests::specs_name_their_company_like_the_app ... ok
+test lines::tests::parses_open ... ok
+test disclosure::tests::recipients_are_the_companies_the_line_names ... ok
+test lines::tests::key_aliases_match_the_brain ... ok
+test disclosure::tests::a_key_in_the_shell_shows_up_as_a_named_company ... ok
+test consent::tests::no_answer_or_a_no_sends_nothing_and_remembers_nothing ... ok
+test disclosure::tests::an_older_brain_that_does_not_say_is_named_as_unknown ... ok
+test disclosure::tests::offline_jobs_and_local_voice_are_not_named ... ok
+test disclosure::tests::a_brain_on_another_machine_is_a_recipient ... ok
+test disclosure::tests::self_hosted_servers_are_named_only_off_this_computer ... ok
+test consent::tests::the_sharing_line_comes_after_the_yes_only ... ok
+test consent::tests::a_corrupt_consent_file_asks_again_and_is_replaced ... ok
+test consent::tests::yes_on_the_command_line_accepts_without_asking_and_is_kept ... ok
+test consent::tests::enter_accepts_once_per_recipient_set_and_a_new_company_asks_again ... ok
+test consent::tests::everything_local_still_needs_the_first_yes ... ok
+test lines::tests::parses_the_demo_script_and_elements ... ok
+test lines::tests::reads_key_names_as_the_brain_does ... ok
+test lines::tests::reads_lines_as_models_write_them ... ok
+test lines::tests::rejects_malformed_lines ... ok
+test lines::tests::unknown_key_names_are_not_mapped ... ok
+test owner::tests::another_program_on_the_port_moves_our_brain_to_the_next_free_one ... ok
+test media::tests::round_trip_matches_python_struct_layout ... ok
+test owner::tests::proofs_are_the_brains_proofs ... ok
+test owner::tests::random_hex_is_fresh_and_long_enough_for_the_brain ... ok
+test owner::tests::sha256_and_hmac_match_the_standard_vectors ... ok
+test plan::tests::a_stop_lets_go_where_the_button_went_down ... ok
+test plan::tests::coordinate_free_lines_can_be_planned_without_a_frame ... ok
+test plan::tests::held_keys_carry_the_names_the_brain_reads ... ok
+test owner::tests::the_probe_tells_a_freefall_brain_from_another_program_and_an_empty_port ... ok
+test plan::tests::held_tracks_holds_and_releases_in_reverse ... ok
+test plan::tests::maps_frame_pixels_into_the_region ... ok
+test plan::tests::plans_clicks_combos_and_text ... ok
+test plan::tests::scroll_pixels_become_signed_lines_like_the_other_planners ... ok
+test privacy::tests::a_vault_under_another_window_is_hidden_only_where_it_shows ... ok
+test privacy::tests::black_out_clears_every_pixel_of_a_hidden_window ... ok
+test privacy::tests::dialog_text_is_capped_and_an_empty_inner_dialog_keeps_the_outer_one ... ok
+test privacy::tests::element_table_holds_only_the_target_and_lists_password_fields_by_role_and_frame_only ... ok
+test privacy::tests::elements_in_a_dialog_carry_its_title_and_text ... ok
+test privacy::tests::empty_controls_do_not_count_toward_the_element_limit ... ok
+test privacy::tests::frame_guard_latches_on_a_foreign_frame_or_pid_reuse ... ok
+test privacy::tests::full_screen_is_the_default_scope_and_captures_the_display ... ok
+test privacy::tests::non_positive_bounds_skip_the_node_but_keep_visible_children ... ok
+test privacy::tests::only_the_visible_part_of_a_vault_is_hidden ... ok
+test privacy::tests::other_apps_names_never_reach_the_wire ... ok
+test privacy::tests::password_managers_are_known_by_process_name_or_system_title ... ok
+test privacy::tests::private_display_follows_the_top_window_of_the_bound_instance ... ok
+test privacy::tests::private_mode_crops_to_the_target_and_fails_closed ... ok
+test privacy::tests::private_mode_target_vaults_are_covered_only_by_the_targets_own_windows ... ok
+test privacy::tests::the_focused_element_is_named_by_role_and_name_never_by_value ... ok
+test privacy::tests::the_gate_rows_hold_what_the_read_listed_before_out_of_view_was_left_out ... ok
+test privacy::tests::the_gate_rows_never_name_a_password_field_or_another_app ... ok
+test privacy::tests::typing_lands_in_a_password_field_when_it_has_focus_or_was_clicked ... ok
+test runner::tests::a_brain_that_serves_another_freefall_is_named_plainly ... ok
+test runner::tests::a_dry_run_result_says_nothing_reached_the_app ... ok
+test runner::tests::a_bare_launch_connects_and_sends_no_frame ... ok
+test runner::tests::a_repeated_text_or_private_is_refused_not_dropped ... ok
+test runner::tests::a_refused_request_ends_at_once_with_the_brains_words ... ok
+test runner::tests::a_missing_model_key_is_named_before_the_consent_question_and_the_run_goes_on ... ok
+test runner::tests::a_session_with_an_owner_token_needs_the_brains_matching_proof ... ok
+test runner::tests::a_real_run_names_the_recipients_and_waits_for_a_yes_before_the_first_frame ... ok
+test runner::tests::desktop_refuses_missing_owner_and_automatic_consent ... ok
+test runner::tests::dry_run_is_the_default_and_drive_is_refused ... ok
+test runner::tests::linux_and_windows_start_private_mode_on_the_apps_display ... ok
+test runner::tests::background_refresh_follows_the_last_action_and_keeps_the_regular_check ... ok
+test runner::tests::linux_private_mode_starts_on_display_one_while_no_window_is_painted ... ok
+test runner::tests::log_lines_prefix_each_line_and_count_repeats ... ok
+test runner::tests::no_extra_frame_for_finished_refused_or_simulated_actions ... ok
+test runner::tests::nothing_the_brain_sends_before_its_proof_is_acted_on ... ok
+test runner::tests::yes_is_a_flag ... ok
+test runner::tests::refresh_only_while_the_task_is_pending ... ok
+test safety::tests::agent_input_is_ignored_and_user_input_interrupts ... ok
+test safety::tests::escape_twice_within_a_second_kills ... ok
+test safety::tests::modes_gate_commands ... ok
+test session::tests::a_refusal_hint_needs_one_unambiguous_input_family ... ok
+test session::tests::start_with_a_passed_deadline_returns_an_error ... ok
+test session::tests::start_with_the_longest_timeout_does_not_overflow ... ok
+test transport::tests::a_clean_end_of_stream_reads_as_zero_bytes ... ok
+test transport::tests::a_huge_timeout_does_not_overflow ... ok
+test transport::tests::a_plain_http_answer_names_the_likely_port_owner ... ok
+test transport::tests::a_reader_error_is_never_mistaken_for_a_timeout ... ok
+test transport::tests::a_reader_that_stops_without_a_word_is_an_error_not_a_clean_end ... ok
+test transport::tests::connect_falls_back_across_loopback_addresses ... ok
+test transport::tests::connect_never_tries_a_list_with_a_non_loopback_address ... ok
+test transport::tests::only_loopback_brains ... ok
+test transport::tests::localhost_connects_to_ipv4_only_brain ... ok
+test transport::tests::order_loopback_addrs_prefers_ipv4_before_ipv6 ... ok
+test transport::tests::the_reader_queue_is_bounded ... ok
+test transport::tests::ws_brain_that_goes_away_reads_as_closed_or_error ... ok
+test transport::tests::ws_connect_handles_a_huge_timeout ... ok
+test typed::tests::other_text_is_left_alone ... ok
+test typed::tests::type_lines_keep_only_their_length ... ok
+test session::tests::start_with_a_silent_brain_returns_an_error_after_its_timeout ... ok
+test transport::tests::ws_never_polls_with_a_socket_read_timeout ... ok
+test runner::tests::nothing_read_during_the_consent_question_is_acted_on_before_the_yes ... ok
+test transport::tests::ws_a_zero_timeout_still_reads_what_the_brain_already_sent ... ok
+test consent::tests::a_slow_answer_keeps_calling_idle_until_it_comes ... ok
+test transport::tests::ws_messages_survive_many_short_timeouts ... ok
+test transport::tests::ws_timeout_waits_about_as_long_as_asked ... ok
+test runner::tests::pings_during_a_long_consent_question_keep_the_session_open ... ok
+
+test result: ok. 99 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.09s
+
+     Running tests/brain_e2e.rs ([workspace]/repo/clients/target/debug/deps/brain_e2e-4da31abc6e219b40)
+
+running 11 tests
+test a_bare_run_says_it_was_a_connection_check ... ok
+test a_brain_this_launch_did_not_start_is_named_unverified ... ok
+test private_background_demo_with_the_real_brain_posts_nothing ... ok
+test runner_distinguishes_a_connection_check_from_an_unfinished_request ... ok
+test the_runner_stops_on_escape_twice_from_the_monitor ... ok
+test dry_run_demo_with_the_real_brain_posts_nothing ... ok
+test the_binaries_runner_finishes_the_demo ... ok
+test the_brain_this_launch_started_proves_its_owner_token_before_any_frame ... ok
+test runner_takes_the_largest_seconds_without_overflowing ... ok
+test private_background_script_with_the_real_brain_stays_on_the_target ... ok
+test a_refused_first_capture_leaves_a_line ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.36s
+
+     Running tests/focus_report.rs ([workspace]/repo/clients/target/debug/deps/focus_report-cc08d9d0a3e48796)
+
+running 2 tests
+test another_apps_focus_and_full_screen_sessions_report_nothing ... ok
+test the_focused_element_reaches_the_brain_by_role_and_name_on_change ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.83s
+
+     Running tests/keyless_instant.rs ([workspace]/repo/clients/target/debug/deps/keyless_instant-3a98995ebbf877e7)
+
+running 2 tests
+test a_keyless_planner_request_still_ends_with_the_brains_key_error ... ok
+test a_keyless_instant_command_still_runs_on_windows_and_linux_after_the_key_fix ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.78s
+
+     Running tests/session_fake.rs ([workspace]/repo/clients/target/debug/deps/session_fake-432c01c9b0663003)
+
+running 40 tests
+test client_state_never_names_another_app ... ok
+test a_password_manager_that_opens_during_the_grab_is_hidden_too ... ok
+test commands_inherit_the_batch_frame_unless_they_name_their_own ... ok
+test a_tab_then_more_text_in_one_line_needs_a_yes ... ok
+test background_refuses_focus_stealing_element_lines_and_says_why ... ok
+test a_password_field_is_listed_by_role_and_frame_and_never_typed_into_without_a_yes ... ok
+test a_focus_read_that_fails_counts_as_a_password_field ... ok
+test a_confirmed_type_into_a_password_row_focuses_it_and_types_keys_in_drive ... ok
+test confirmations_are_denied_and_queries_never_read_other_apps ... ok
+test background_mode_never_takes_over_but_esc_twice_still_stops ... ok
+test a_failed_post_releases_and_so_do_release_all_and_exit ... ok
+test background_off_target_window_refusals_get_distinct_local_hints ... ok
+test dry_run_types_nothing_so_it_is_never_refused ... ok
+test each_capture_cycle_reads_the_live_display_layout ... ok
+test a_target_hidden_from_the_first_capture_is_reported_too ... ok
+test frames_say_they_were_captured_after_the_inputs_before_them ... ok
+test keyboard_and_text_commands_do_not_require_a_frame_mapping ... ok
+test escape_twice_mid_batch_stops_before_the_next_command_in_any_mode ... ok
+test a_stop_mid_drag_lets_go_where_the_button_went_down ... ok
+test open_is_planned_in_dry_run_and_never_leaves_the_target ... ok
+test password_manager_windows_are_hidden_from_every_frame_unless_turned_off ... ok
+test escape_twice_nacks_and_stops_every_later_command ... ok
+test private_background_session_acts_on_the_target_without_the_pointer ... ok
+test escape_twice_releases_what_the_agent_holds ... ok
+test return_or_space_into_a_password_field_needs_a_yes ... ok
+test full_screen_dry_run_plans_and_posts_nothing ... ok
+test guide_mode_refuses_every_acting_command_and_posts_nothing ... ok
+test session_create_carries_the_platform ... ok
+test windows_private_session_announces_the_selected_display_before_the_first_frame ... ok
+test takeover_fires_while_a_batch_runs_and_the_rest_never_runs ... ok
+test the_runner_loop_sees_takeover_while_the_agent_holds_a_key ... ok
+test private_capture_stops_for_good_when_the_pid_is_reused ... ok
+test unverified_drive_text_still_asks_and_stale_approval_cannot_post ... ok
+test a_wait_holds_back_later_commands_and_the_session_stays_responsive ... ok
+test off_target_window_hints_stay_gated_to_exact_windows_background_post_failures ... ok
+test a_hidden_target_window_is_reported_as_a_frame_hold_until_it_is_back ... ok
+test stop_cuts_a_wait_short_and_drops_what_follows ... ok
+test a_click_into_a_password_field_still_counts_after_its_frame_expires ... ok
+test keys_on_an_expired_frame_never_reach_a_password_field_even_with_a_yes ... ok
+test pointer_lines_on_an_expired_frame_fail_closed ... ok
+
+test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+     Running tests/spec.rs ([workspace]/repo/clients/target/debug/deps/spec-0f319573fef7a73e)
+
+running 4 tests
+test dialog_elements_match_the_shared_fixture ... ok
+test client_payloads_fit_the_spec ... ok
+test same_events_media_header_and_modes ... ok
+test every_brain_example_parses ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/transport_timeout.rs ([workspace]/repo/clients/target/debug/deps/transport_timeout-7282fc275598a6c8)
+
+running 1 test
+test a_brain_that_stops_reading_ends_the_send_with_a_reason ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.10s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_gate-8ea677cb954c031e)
+
+running 47 tests
+test config::tests::zero_the_default_and_one_load ... ok
+test config::tests::a_percent_is_refused_with_the_fraction_to_use ... ok
+test config::tests::outside_zero_to_one_is_refused ... ok
+test config::tests::a_string_or_a_boolean_is_refused ... ok
+test deny::tests::a_command_spelled_in_escape_codes_asks ... ok
+test deny::tests::a_download_run_by_a_later_command_on_the_line_is_found ... ok
+test agent::tests::continuations_join_across_every_line_break_and_crlf ... ok
+test agent::tests::every_line_break_starts_a_command_and_continues_with_a_backslash ... ok
+test agent::tests::quotes_case_folding_and_later_commands_read_as_in_python ... ok
+test agent::tests::agent_commands_match_python ... ok
+test deny::tests::ansi_c_escapes_are_decoded_for_the_check ... ok
+test agent::tests::stays_fast_at_the_type_cap ... ok
+test deny::tests::more_windows_spellings_are_denied_and_regex_anchors_are_not ... ok
+test deny::tests::long_whitespace_after_a_pipe_or_windows_shell_name_finishes_like_python ... ok
+test deny::tests::a_nul_cuts_the_ansi_c_string_as_in_bash ... ok
+test deny::tests::a_fetch_piped_into_a_shell_at_any_path_is_denied ... ok
+test deny::tests::empty_and_nested_substitutions_and_cmd_flow_are_denied ... ok
+test deny::tests::a_fetch_run_by_an_interpreter_or_another_shell_spelling_is_denied ... ok
+test deny::tests::installer_one_liners_and_hidden_shell_spellings_are_denied ... ok
+test deny::tests::a_command_word_ends_only_at_a_separator_or_before_a_path ... ok
+test deny::tests::powershell_and_cmd_spellings_are_denied ... ok
+test deny::tests::prose_and_reading_a_download_are_not_a_run ... ok
+test deny::tests::denies_what_the_python_docstring_names ... ok
+test deny::tests::round_three_spellings_are_denied ... ok
+test deny::tests::shell_substitutions_power_and_key_commands_are_denied ... ok
+test deny::tests::a_decoy_quote_before_case_esac_or_dollar_paren_paren_hides_no_command ... ok
+test deny::tests::the_ansi_c_scanner_reads_strings_as_bash_does ... ok
+test deny::tests::start_after_at_assignment_cmd_keywords_and_marks_inside_a_word_is_denied ... ok
+test deny::tests::the_legacy_reading_keeps_340s_case_esac_and_arithmetic ... ok
+test deny::tests::windows_deny_variants ... ok
+test deny::tests::windows_deny_variants_round_two ... ok
+test keys::tests::client_names_become_gate_names ... ok
+test rules::tests::a_windows_brains_forward_delete_is_the_mac_delete_key ... ok
+test deny::tests::interpreter_and_windows_spellings_finish_at_the_cap ... ok
+test rules::tests::ansi_c_strings_in_substitutions_never_run_unseen ... ok
+test rules::tests::backspace_in_a_text_input_runs ... ok
+test rules::tests::changes_to_microsoft_defender_ask_on_windows_only ... ok
+test rules::tests::closes_reads_held_keys_and_typed_chords ... ok
+test rules::tests::combos_on_each_platform ... ok
+test rules::tests::confirmations_off_still_asks_before_closing ... ok
+test rules::tests::control_m_j_and_o_are_focus_keys_like_return ... ok
+test rules::tests::delete_outside_a_text_input_asks ... ok
+test rules::tests::held_keys_make_chords_and_note_ran_tracks_them ... ok
+test rules::tests::quit_and_close_keys_always_ask ... ok
+test rules::tests::reported_held_names_are_gate_names ... ok
+test rules::tests::text_rules_join_continuations_and_gate_agent_commands ... ok
+test deny::tests::the_slowest_known_inputs_finish_like_python ... ok
+
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.12s
+
+     Running tests/backtracking.rs ([workspace]/repo/clients/target/debug/deps/backtracking-bc39145a49f9165b)
+
+running 4 tests
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ignored, timing: make ci-rust and test-gate-parity run it with --release
+test load_does_not_fail_a_linear_search ... ignored, timing: make ci-rust and test-gate-parity run it with --release
+test the_growth_check_still_catches_a_quadratic_search ... ignored, timing: make ci-rust and test-gate-parity run it with --release
+test no_adversarial_repeat_reaches_the_backtrack_limit has been running for over 60 seconds
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+
+test result: ok. 1 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 97.90s
+
+     Running tests/config_parity.rs ([workspace]/repo/clients/target/debug/deps/config_parity-fe40da0c7cc998c5)
+
+running 2 tests
+test the_fixture_has_both_outcomes_of_each_kind ... ok
+test every_risk_threshold_loads_or_is_refused_like_python ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/parity.rs ([workspace]/repo/clients/target/debug/deps/parity-05afed131281b2ca)
+
+running 14 tests
+test reviewed_stricter_names_only_a_shell_name_followed_by_long_whitespace ... ok
+test the_delete_floor_matches_python ... ok
+test prose_start_is_narrow ... ok
+test python_classes_and_patterns_are_the_fixture_ones ... ok
+test close_cases_are_in_the_fixture ... ok
+test pending_entries_still_differ ... ok
+test case_folding_matches_python_for_every_letter ... ok
+test reported_held_names_match_python ... ok
+test rule_layer_matches_python_on_every_case ... ok
+test the_windows_check_is_never_laxer_than_mains_except_reviewed ... ok
+test probes_and_fuzz_match_python ... ok
+test deny_templates_match_python_on_every_swept_code_point has been running for over 60 seconds
+test deny_text_matches_python_on_every_text has been running for over 60 seconds
+test the_deny_check_is_never_laxer_than_mains_reading has been running for over 60 seconds
+test the_deny_check_is_never_laxer_than_mains_reading ... ok
+test deny_text_matches_python_on_every_text ... ok
+test deny_templates_match_python_on_every_swept_code_point ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 143.01s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_lines-c1bcd19a1170a3da)
+
+running 15 tests
+test elements::tests::roles_lower_like_python ... ok
+test events::tests::twenty_emoji_fit_the_utf16_limit ... ok
+test keys::tests::names_aliases_and_combos ... ok
+test events::tests::ascii_and_cjk_are_cut_every_twenty ... ok
+test links::tests::unquote_decodes_ascii_runs_and_replaces_bad_utf8 ... ok
+test links::tests::drive_paths_stay_unknown_schemes_and_programs_shares_devices_are_refused ... ok
+test elements::tests::malformed_tables_are_refused ... ok
+test elements::tests::duplicate_numbers_are_refused_even_when_the_first_is_offscreen ... ok
+test events::tests::one_glyph_longer_than_the_limit_is_split_at_the_limit ... ok
+test mapping::tests::a_retina_secondary_display ... ok
+test mapping::tests::round1_is_pythons_round ... ok
+test elements::tests::a_table_drops_offscreen_elements_and_format_characters ... ok
+test events::tests::glyphs_are_never_split_or_dropped_at_a_boundary ... ok
+test links::tests::a_port_longer_than_pythons_int_digit_limit_is_invalid ... ok
+test links::tests::schemes_hosts_and_mailto_fields ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/act_parity.rs ([workspace]/repo/clients/target/debug/deps/act_parity-cbf4e1900d176a52)
+
+running 7 tests
+test draw_budgets_match_python ... ok
+test event_plans_match_python ... ok
+test key_codes_and_flags_match_python ... ok
+test mappings_match_python ... ok
+test element_stores_match_python ... ok
+test element_tables_match_python ... ok
+test text_cleaning_and_roles_match_python_on_every_swept_code_point ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.02s
+
+     Running tests/parity.rs ([workspace]/repo/clients/target/debug/deps/parity-9032f42c5366746c)
+
+running 6 tests
+test tables_come_from_the_fixture_python ... ok
+test every_streamed_session_parses_like_python ... ok
+test secret_asking_and_links_match_python ... ok
+test every_line_parses_like_python ... ok
+test key_names_match_python ... ok
+test line_templates_match_python_on_every_swept_code_point ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.49s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_linux-f0015075ac9d6a15)
+
+running 110 tests
+test atspi::tests::a_terminal_is_not_a_text_field ... ok
+test frames::tests::a_tiled_dma_buf_becomes_a_frame_through_the_gpu ... ok
+test atspi::tests::states_and_mapping ... ok
+test frames::tests::fail_clears_existing_frame_and_preserves_first_error ... ok
+test atspi::tests::a_failed_get_name_falls_back_to_the_localized_name ... ok
+test atspi::tests::a_press_is_found_whatever_the_desktop_language ... ok
+test atspi::tests::an_unknown_action_is_never_pressed_in_any_language ... ok
+test display::tests::detects_the_session ... ok
+test atspi::tests::names_are_read_one_at_a_time_and_only_as_far_as_needed ... ok
+test frames::tests::full_screen_slot_keeps_black_frames ... ok
+test atspi::tests::protected_text_is_listed_by_role_and_frame_only ... ok
+test atspi::tests::a_button_in_a_dialog_or_alert_carries_its_text ... ok
+test ax::tests::acts_on_the_listed_object_and_refuses_stale_ones ... ok
+test atspi::tests::the_walk_marks_a_dialog_by_its_numeric_role ... ok
+test atspi::tests::walks_only_the_target_and_never_reads_password_text ... ok
+test frames::tests::only_a_linear_dma_buf_is_read_by_the_cpu ... ok
+test frames::tests::only_single_plane_modifiers_are_offered ... ok
+test frames::tests::returns_immediately_when_frame_already_present ... ok
+test frames::tests::without_a_working_gpu_a_tiled_buffer_is_skipped_with_the_reason ... ok
+test gpu::tests::a_real_dma_buf_reads_back_through_egl_in_row_order ... ok
+test gpu::tests::the_import_names_the_plane_and_splits_the_modifier ... ok
+test input::tests::a_failed_event_lets_go_of_what_already_went_down ... ok
+test input::tests::a_release_that_fails_still_tries_the_rest_and_forgets_them ... ok
+test frames::tests::exits_promptly_on_stream_failure ... ok
+test input::tests::background_never_posts_coordinates ... ok
+test frames::tests::clear_frame_drops_stale_pixels_until_replacement_arrives ... ok
+test input::tests::drive_post_tracks_what_is_held_and_lets_go_of_it ... ok
+test input::tests::events_to_ops ... ok
+test input::tests::key_names_the_brain_accepts_are_pressed_as_that_key ... ok
+test input::tests::scroll_commands_keep_the_page_direction ... ok
+test input::tests::the_modifier_check_skips_only_what_the_agent_holds ... ok
+test keysyms::tests::names_chars_and_buttons ... ok
+test monitor::tests::a_failed_registration_is_named_only_when_binding_fails ... ok
+test monitor::tests::a_joined_monitor_hears_every_side_and_a_dead_one_still_stops ... ok
+test monitor::tests::a_stop_or_a_dead_thread_is_esc_twice_to_the_core ... ok
+test monitor::tests::an_idle_monitor_never_reports_a_stop ... ok
+test monitor::tests::raw_events_map_and_xtest_is_tagged ... ok
+test monitor::tests::the_portal_app_id_defaults_and_can_be_overridden ... ok
+test monitor::tests::the_stop_methods_are_named_plainly ... ok
+test frames::tests::waits_for_a_frame_that_arrives_after_connect ... ok
+test monitor::tests::the_stop_shortcut_needs_keys_the_compositor_bound ... ok
+test frames::tests::private_slot_never_serves_an_undrawn_window_frame ... ok
+test pixels::tests::common_layouts_ignore_alpha_and_padding_between_rows ... ok
+test pixels::tests::converts_x11_and_pipewire_layouts ... ok
+test pixels::tests::downscales_and_encodes_jpeg ... ok
+test pixels::tests::drawn_means_a_colour_byte_is_set ... ok
+test pixels::tests::frame_and_buffer_sizes ... ok
+test pixels::tests::packed_bgr_keeps_its_three_byte_pixels ... ok
+test pixels::tests::paste_writes_only_inside_the_clip ... ok
+test portal::tests::a_portal_serial_is_linked_by_serial_even_when_its_node_id_names_another_node ... ok
+test portal::tests::a_portal_serial_the_remote_does_not_list_is_refused ... ok
+test portal::tests::a_portal_that_answers_or_goes_away_is_told_apart_from_a_timeout ... ok
+test portal::tests::a_portal_without_remote_desktop_is_recognised_and_names_the_modes_that_work ... ok
+test portal::tests::only_use_frame_dimensions_when_portal_size_is_unavailable ... ok
+test portal::tests::other_stream_errors_keep_pipewires_message ... ok
+test portal::tests::paths_codes_and_streams ... ok
+test portal::tests::a_failed_format_negotiation_stops_at_once_with_a_clear_error ... ok
+test portal::tests::select_sources_is_asked_again_without_a_cursor_only_for_other_errors ... ok
+test portal::tests::the_picker_line_says_what_to_pick_and_how_long_it_waits ... ok
+test portal::tests::the_picker_wait_is_shared_by_every_step_of_one_start ... ok
+test portal::tests::without_a_serial_an_unlisted_node_id_is_refused ... ok
+test portal::tests::without_a_serial_only_the_sessions_own_node_id_is_linked ... ok
+test portal::tests::kde_window_stream_without_a_size_gets_its_window_from_the_first_frame ... ok
+test frames::tests::timeout_reports_skip_reason_or_no_buffers ... ok
+test portal_dbus::tests::a_stream_keeps_its_pipewire_serial ... ok
+test portal::tests::a_picker_nobody_answers_ends_with_a_clear_error_within_the_wait ... ok
+test portal_dbus::tests::a_stream_without_a_serial_still_parses ... ok
+test proc::tests::exe_names ... ok
+test proc::tests::parses_start_time_even_with_odd_command_names ... ok
+test restore::tests::a_pid_name_is_never_remembered ... ok
+test restore::tests::a_damaged_token_file_is_no_token ... ok
+test restore::tests::a_refused_token_is_retried_without_it_but_a_cancel_is_final ... ok
+test restore::tests::a_restored_window_names_the_file_to_delete ... ok
+test restore::tests::a_rejected_token_is_dropped_and_the_portal_asks_again ... ok
+test restore::tests::a_token_round_trips_and_is_replaced_by_the_next_one ... ok
+test restore::tests::each_kind_and_source_has_its_own_token ... ok
+test restore::tests::odd_app_names_never_leave_the_folder_or_collide ... ok
+test restore::tests::persistence_goes_on_select_devices_for_drive_and_select_sources_otherwise ... ok
+test restore::tests::the_first_run_asks_and_the_next_run_restores ... ok
+test restore::tests::the_token_file_is_0600_and_its_folder_0700 ... ok
+test restore::tests::without_a_home_folder_the_portal_just_asks ... ok
+test stopfile::tests::a_dead_watcher_still_reads_as_a_stop ... ok
+test stopfile::tests::a_planted_link_never_empties_its_target_and_a_looser_folder_is_tightened ... ok
+test stopfile::tests::a_signal_is_a_stop_and_is_taken_once ... ok
+test stopfile::tests::asking_twice_before_the_run_looks_is_one_stop ... ok
+test stopfile::tests::sigusr1_sets_the_flag_once_the_handler_is_installed ... ok
+test stopfile::tests::the_stop_file_and_its_folder_are_private ... ok
+test target::tests::answers_at_once_unless_nothing_matches ... ok
+test target::tests::resolves_one_instance_and_refuses_ambiguity ... ok
+test target::tests::two_instances_that_register_late_are_refused ... ok
+test target::tests::waits_for_an_app_that_registers_late ... ok
+test tests::a_dry_run_without_a_stop_monitor_keeps_running ... ok
+test tests::client_name_reports_the_package_release ... ok
+test tests::disclosure_platform_and_the_stop_monitor_rule ... ok
+test tests::esc_twice_still_stops_next_to_the_stop_file ... ok
+test tests::max_width_is_taken_out_before_the_shared_parser ... ok
+test tests::with_no_stop_at_all_background_is_still_refused_with_every_reason ... ok
+test windows::tests::a_resize_right_after_tracking_unpaints_and_drops_what_was_read ... ok
+test windows::tests::a_vault_under_another_window_is_hidden_only_where_it_shows ... ok
+test windows::tests::a_window_counts_only_after_damage_covers_it_and_again_after_map_or_resize ... ok
+test windows::tests::no_frame_is_sent_after_a_resize_right_after_tracking ... ok
+test windows::tests::owners_need_a_live_process_and_private_sources_are_the_targets_only ... ok
+test windows::tests::password_manager_windows_are_listed_by_app_name_and_title ... ok
+test windows::tests::private_mode_normal_target_still_covers_a_background_vault ... ok
+test windows::tests::private_mode_target_vaults_are_not_covered_by_other_apps_windows ... ok
+test tests::without_a_stop_shortcut_background_mode_runs_and_freefall_linux_stop_stops_it ... ok
+test target::tests::gives_up_on_an_unknown_name_after_the_wait ... ok
+test stopfile::tests::a_stop_file_left_from_before_does_not_stop_a_new_run ... ok
+test tests::the_frame_width_defaults_to_1920_and_follows_the_flag ... ok
+test stopfile::tests::freefall_linux_stop_reaches_the_watcher_and_is_used_once ... ok
+
+test result: ok. 110 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.81s
+
+     Running unittests src/main.rs ([workspace]/repo/clients/target/debug/deps/freefall_linux-23f86517bbc4b6b4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/bare_launch.rs ([workspace]/repo/clients/target/debug/deps/bare_launch-ce1503d073ee7040)
+
+running 1 test
+test a_run_without_text_builds_no_screen_backend ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/help.rs ([workspace]/repo/clients/target/debug/deps/help-4cf2a96aac92cb45)
+
+running 1 test
+test help_explains_the_simulated_desktop_without_contacting_a_brain ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/xvfb_e2e.rs ([workspace]/repo/clients/target/debug/deps/xvfb_e2e-715d1afb41181312)
+
+running 1 test
+test xvfb_end_to_end ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/xvfb_hidden.rs ([workspace]/repo/clients/target/debug/deps/xvfb_hidden-d67ae47c4b5042f8)
+
+running 1 test
+test a_minimized_or_moved_window_is_reported_as_a_frame_hold ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_protocol-5e29454f55809697)
+
+running 4 tests
+test tests::platform_comes_from_the_client_binary ... ok
+test tests::modes_use_wire_names ... ok
+test tests::parses_commands_and_rejects_unknown_events ... ok
+test tests::open_items_carry_activate_and_others_leave_it_out ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/spec.rs ([workspace]/repo/clients/target/debug/deps/spec-72344a48a28a0e8a)
+
+running 5 tests
+test unknown_fields_and_wrong_directions_are_refused ... ok
+test frames_parse_and_encode ... ok
+test brain_payloads_round_trip_with_every_field ... ok
+test every_client_example_decodes_for_each_of_its_events ... ok
+test client_payloads_round_trip_with_every_field ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_pycompat-57788d4cf5144850)
+
+running 9 tests
+test text::tests::lower_like_python ... ok
+test text::tests::python_whitespace_digits_and_rounding ... ok
+test pattern::tests::groups_escapes_and_flags ... ok
+test text::tests::float_repr_like_python ... ok
+test text::tests::repr_like_python ... ok
+test pattern::tests::backreferences_are_refused - should panic ... ok
+test pattern::tests::fold_letters_go_first_and_keep_a_trailing_hyphen_literal ... ok
+test re::tests::python_semantics ... ok
+test pattern::tests::complements_follow_pythons_classes ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs ([workspace]/repo/clients/target/debug/deps/freefall_windows-ffeeaef0dc374eb8)
+
+running 144 tests
+test background::tests::a_click_is_down_and_up_at_the_planned_point ... ok
+test background::tests::a_modifier_by_another_name_is_still_refused_in_background ... ok
+test background::tests::modifier_shortcuts_are_refused_in_background ... ok
+test background::tests::only_click_and_double_batches_count_as_clicks ... ok
+test background::tests::text_is_chars_and_named_keys_are_key_messages ... ok
+test background::tests::lparams_pack_like_win32 ... ok
+test background::tests::unicode_newlines_and_tabs_emit_key_messages ... ok
+test background::tests::verify_typed_accepts_changed_text_and_slow_threads ... ok
+test background::tests::verify_typed_catches_silent_drops_without_leaking_text ... ok
+test background::tests::verify_typed_waits_for_a_busy_ui_thread_before_failing ... ok
+test background::tests::wheel_deltas_match_drive_mode ... ok
+test background::tests::readback_target_filters_pure_text_batches ... ok
+test brain::tests::a_launcher_token_is_used_only_while_its_brain_listens ... ok
+test background::tests::verify_typed_never_panics_on_non_ascii_text ... ok
+test brain::tests::the_bundled_python_is_one_folder_above_bin ... ok
+test brain::tests::the_command_is_freefall_brain_cmd_on_the_clients_port ... ok
+test frame::tests::a_frame_is_cut_off_only_when_its_content_outgrew_the_buffers ... ok
+test frame::tests::bgr24_rows_are_padded_to_four_bytes ... ok
+test frame::tests::capture_in_session_zero_names_the_session_not_the_windows_version ... ok
+test frame::tests::capture_reports_the_real_error_and_the_version_only_when_unsupported ... ok
+test frame::tests::capture_reports_the_real_error_and_what_to_try ... ok
+test frame::tests::composite_holds_only_the_target_windows_on_black ... ok
+test frame::tests::composite_keeps_lower_pixels_outside_the_upper_capture ... ok
+test frame::tests::composite_keeps_the_pixel_mapping_at_fractional_origins ... ok
+test frame::tests::crop_takes_the_region_from_a_display_with_an_origin ... ok
+test frame::tests::denied_capture_consent_fails_closed_even_when_capture_is_supported ... ok
+test brain::tests::a_brain_that_exits_at_once_reports_its_own_output ... ok
+test frame::tests::downscale_keeps_aspect_and_averages ... ok
+test brain::tests::nothing_starts_outside_an_install_or_when_a_brain_listens ... ok
+test frame::tests::composite_matches_the_per_pixel_mapping_on_random_layouts ... ok
+test brain::tests::a_listening_brain_is_used_and_stopped_on_drop ... ok
+test frame::tests::empty_capture_frames_have_no_pixels ... ok
+test frame::tests::fit_averages_rows_even_when_the_width_cannot_shrink ... ok
+test frame::tests::one_window_that_refuses_its_capture_is_black_and_the_others_still_make_the_frame ... ok
+test frame::tests::readback_strips_row_padding ... ok
+test hooks::tests::a_failed_message_loop_stops_instead_of_spinning ... ok
+test hooks::tests::only_the_users_presses_and_scrolls_stop_a_typed_line ... ok
+test hooks::tests::shutdown_finishes_when_posting_quit_fails ... ok
+test hooks::tests::user_clicks_take_over_and_unknown_messages_are_skipped ... ok
+test hooks::tests::user_escape_twice_kills_and_agent_input_is_ignored ... ok
+test keys::tests::a_cut_short_batch_releases_everything_held_and_the_half_typed_key ... ok
+test keys::tests::a_held_punctuation_key_goes_up_as_it_went_down_only_with_the_same_layout ... ok
+test keys::tests::a_stop_mid_line_ends_typing_within_one_pause_and_releases_held_keys ... ok
+test keys::tests::a_target_change_mid_line_stops_typing_in_drive ... ok
+test keys::tests::absolute_mapping_hits_the_pixel_and_refuses_outside ... ok
+test keys::tests::drive_tracks_holds_and_sleeps_between_batches ... ok
+test keys::tests::drive_types_one_character_per_sendinput_call ... ok
+test keys::tests::held_keys_go_up_with_the_layout_they_went_down_with ... ok
+test keys::tests::key_names_the_brain_accepts_are_pressed_as_that_key ... ok
+test keys::tests::keys_the_agent_holds_are_left_out_of_the_guard ... ok
+test keys::tests::layout_keys_resolve_without_extra_modifiers ... ok
+test keys::tests::modifier_guard_refuses_while_the_user_holds_one ... ok
+test keys::tests::named_letters_function_and_layout_keys ... ok
+test keys::tests::long_lines_keep_the_measured_typing_pause ... ok
+test keys::tests::only_system_notepad_editors_qualify ... ok
+test keys::tests::private_mode_drive_stays_on_the_target ... ok
+test keys::tests::records_for_a_click_a_combo_text_and_scroll ... ok
+test keys::tests::right_after_a_start_key_any_other_window_still_stops_the_line ... ok
+test keys::tests::right_after_a_start_key_start_may_come_forward_while_typing ... ok
+test keys::tests::scroll_commands_scroll_the_pixels_asked_the_way_asked ... ok
+test frame::tests::fit_keeps_both_edges_within_the_cap_and_the_aspect ... ok
+test keys::tests::start_key_lines_are_win_win_s_and_ctrl_esc_only ... ok
+test keys::tests::start_search_guards_delayed_text_and_submit_across_waits ... ok
+test keys::tests::start_search_refuses_first_character_in_previous_window ... ok
+test keys::tests::start_windows_are_searchhost_start_menu_and_searchapp ... ok
+test keys::tests::task_consent_only_covers_short_literal_words ... ok
+test keys::tests::typing_is_split_into_one_character_per_event ... ok
+test keys::tests::typing_through_start_opening_in_drive ... ok
+test keys::tests::typing_watch_stops_on_input_modifiers_hooks_lost_and_window_changes ... ok
+test keys::tests::unicode_newlines_and_tabs_emit_virtual_keys ... ok
+test keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives ... ok
+test keys::tests::verified_typing_accepts_store_notepad_on_other_drives ... ok
+test keys::tests::verified_typing_accepts_system_notepad_on_other_drives ... ok
+test keys::tests::verified_typing_rejects_lookalike_roots ... ok
+test keys::tests::without_a_start_key_line_start_coming_forward_still_stops_the_line ... ok
+test tests::a_refused_brain_says_how_to_start_one ... ok
+test tests::client_name_reports_the_package_release ... ok
+test tests::real_backends_say_where_they_run ... ok
+test tests::the_disclosure_names_what_is_shared ... ok
+test uia::tests::a_button_in_a_dialog_carries_its_text ... ok
+test uia::tests::a_click_at_a_point_is_judged_by_what_is_shown_there ... ok
+test uia::tests::a_document_is_not_a_text_field ... ok
+test uia::tests::a_focused_control_scrolled_out_of_view_is_kept_with_its_ancestors ... ok
+test uia::tests::a_root_and_an_element_that_cannot_say_are_read_as_before ... ok
+test uia::tests::actions_pick_a_pattern_without_the_pointer ... ok
+test uia::tests::an_element_called_offscreen_is_out_of_view_only_when_its_box_agrees ... ok
+test uia::tests::an_element_out_of_view_is_kept_for_what_is_in_view_under_it ... ok
+test uia::tests::background_refuses_focus_stealing_actions ... ok
+test uia::tests::a_long_list_scrolled_to_its_end_still_lists_what_is_in_view ... ok
+test uia::tests::default_action_is_the_last_press_fallback_and_never_for_passwords ... ok
+test uia::tests::locate_finds_the_table_element_and_never_a_password_field ... ok
+test uia::tests::maps_controls_lists_password_fields_by_role_and_frame_only_and_never_other_processes ... ok
+test uia::tests::names_scrolled_out_of_view_still_reach_the_gate ... ok
+test uia::tests::rects_map_into_the_frame ... ok
+test uia::tests::the_focus_window_marks_a_password_edit_focused ... ok
+test uia::tests::typing_into_a_focused_password_field_scrolled_out_of_view_still_asks ... ok
+test uia::tests::values_are_read_for_plain_fields_only ... ok
+test uia::tests::what_is_scrolled_or_collapsed_out_of_view_is_not_listed ... ok
+test uia::tests::what_is_under_a_password_field_is_still_told_so ... ok
+test uia::tests::zz_probe_offscreen_password_field ... ok
+test winlist::layout_tests::moved_monitor_drops_only_its_stream ... ok
+test winlist::layout_tests::replugged_or_reordered_monitors_drop_their_streams ... ok
+test winlist::layout_tests::unchanged_layout_keeps_every_stream ... ok
+test winlist::shell_tests::desktop_taskbar_and_desktop_window_classes_are_the_shell ... ok
+test winlist::shell_tests::file_explorer_reads_its_folder_window_not_the_desktop_icons ... ok
+test winlist::shell_tests::other_apps_and_a_shell_only_target_are_unchanged ... ok
+test winlist::shell_tests::private_file_explorer_captures_its_folder_window_not_the_desktop ... ok
+test winlist::shell_tests::with_a_folder_window_an_unnamed_window_is_left_out_too ... ok
+test winlist::shell_tests::without_a_folder_window_explorer_keeps_every_window ... ok
+test winlist::tests::a_click_on_the_top_window_never_moves_keys_to_another_field ... ok
+test winlist::tests::a_console_program_in_windows_terminal_is_never_bound_to_the_terminal ... ok
+test winlist::tests::a_store_app_frame_belongs_to_the_app_not_the_frame_host ... ok
+test winlist::tests::a_vault_under_another_window_is_hidden_only_where_it_shows ... ok
+test winlist::tests::background_key_target_refuses_a_clicked_password_field_of_any_class ... ok
+test winlist::tests::background_key_target_refuses_focus_in_another_process ... ok
+test uia::tests::a_read_ends_at_what_it_keeps_or_looks_at ... ok
+test winlist::tests::background_key_target_selects_writable_child_and_skips_passwords ... ok
+test winlist::tests::binding_one_store_app_never_captures_another ... ok
+test winlist::tests::filetime_joins_the_halves ... ok
+test winlist::tests::finds_the_target_by_executable_name ... ok
+test winlist::tests::keys_go_to_the_focus_then_caret_then_active_window ... ok
+test winlist::tests::lists_visible_uncloaked_windows_with_their_instance ... ok
+test winlist::tests::names_the_frame_host_image_in_any_folder_and_case ... ok
+test winlist::tests::no_match_lists_the_windows_considered ... ok
+test winlist::tests::password_manager_windows_are_listed_by_image_and_title ... ok
+test winlist::tests::private_matches_a_full_path_and_a_bare_exe_name_in_any_case ... ok
+test winlist::tests::private_matches_a_mixed_case_exe_suffix_on_either_side ... ok
+test winlist::tests::private_mode_normal_target_still_covers_a_background_vault ... ok
+test winlist::tests::private_mode_paints_only_the_target_bottom_first ... ok
+test winlist::tests::private_mode_store_password_manager_matches_through_owner_not_frame_host ... ok
+test winlist::tests::private_mode_target_vaults_are_not_covered_by_other_apps_windows ... ok
+test winlist::tests::store_notepad_is_found_through_the_frame_host_and_shares_only_its_frame ... ok
+test winlist::tests::the_frame_host_itself_is_never_bound ... ok
+test winlist::tests::windows_terminal_itself_is_refused_in_any_case ... ok
+test brain::tests::a_missing_brain_program_says_so ... ok
+test brain::tests::a_silent_brain_that_never_listens_is_stopped ... ok
+test winlist::tests::private_only_adds_apps_never_loses_one ... ok
+test brain::tests::a_brain_that_dies_during_the_run_says_why ... ok
+test hooks::tests::stalled_worker_does_not_block_shutdown_forever ... ok
+test frame::tests::clicks_on_a_landscape_frame_map_as_before ... ok
+test brain::tests::stopping_says_when_a_process_the_brain_started_still_holds_its_output ... ok
+test frame::tests::clicks_on_a_fitted_portrait_frame_land_on_both_axes ... ok
+test frame::tests::fit_caps_the_height_of_portrait_frames ... ok
+test brain::tests::dropping_the_brain_does_not_wait_for_a_process_it_left_behind ... ok
+
+test result: ok. 144 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.23s
+
+     Running unittests src/bin/fixture.rs ([workspace]/repo/clients/target/debug/deps/freefall_fixture-71ad6a7952e7e9d3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs ([workspace]/repo/clients/target/debug/deps/freefall_windows-ca507b813c7b43c9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/brain_connection_hint.rs ([workspace]/repo/clients/target/debug/deps/brain_connection_hint-f382633f17e7dc49)
+
+running 2 tests
+test a_refused_brain_says_how_to_start_one ... ok
+test a_failed_handshake_keeps_its_own_error ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/brain_platform.rs ([workspace]/repo/clients/target/debug/deps/brain_platform-4ca3273065f49cbc)
+
+running 2 tests
+test the_brain_plans_ctrl_for_the_windows_client ... ok
+test startup_probe_reports_a_missing_model_key_before_any_task ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+     Running tests/e2e_windows.rs ([workspace]/repo/clients/target/debug/deps/e2e_windows-b56e0e5e44b0de3b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/typed_text_reaches_the_field.rs ([workspace]/repo/clients/target/debug/deps/typed_text_reaches_the_field-29ed1f10f3110756)
+
+running 4 tests
+test a_dry_run_result_line_says_nothing_was_typed ... ok
+test with_no_focused_element_the_spaced_type_still_asks_and_nothing_is_typed ... ok
+test a_spaced_type_into_a_focused_edit_control_is_delivered ... ok
+test after_a_line_that_moved_focus_a_spaced_type_is_delivered_once_focus_settles ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.75s
+
+   Doc-tests freefall_client_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_gate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_lines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_linux
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_protocol
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_pycompat
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests freefall_windows
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+FREEFALL_BACKTRACKING=full PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" cargo test --locked --release --manifest-path clients/Cargo.toml -p freefall-gate --test backtracking
+    Finished `release` profile [optimized] target(s) in 0.13s
+     Running tests/backtracking.rs ([workspace]/repo/clients/target/release/deps/backtracking-d69806a3110d396e)
+
+running 4 tests
+test load_does_not_fail_a_linear_search ... ok
+test the_growth_check_still_catches_a_quadratic_search ... ok
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+test every_deny_pattern_stays_linear_on_adversarial_repeats has been running for over 60 seconds
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 717.39s
+
+swift: macOS only, skipped on Linux
+.tools/bin/gitleaks detect --source . --no-banner --redact --exit-code 1
+2:28PM INF Unknown SCM platform. Use --platform to include links in findings. host=
+2:29PM INF 105 commits scanned.
+2:29PM INF scanned ~377494450 bytes (377.49 MB) in 32.9s
+2:29PM INF no leaks found
+.tools/venv/bin/python scripts/ci/gate.py pins --out .scratch/ci/pins.txt
+pins: ok
+.tools/venv/bin/python scripts/ci/gate.py audit-ignores --pip-audit .tools/venv/bin/pip-audit
+audit-ignores: ok
+.tools/venv/bin/pip-audit --strict --progress-spinner off --no-deps --disable-pip --ignore-vuln CVE-2026-137940 -r .scratch/ci/pins.txt
+WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+No known vulnerabilities found, 1 ignored
+No known vulnerabilities found, 1 ignored
+.tools/venv/bin/pip-audit --strict --progress-spinner off --require-hashes --disable-pip -r scripts/ci/requirements-tools.txt
+No known vulnerabilities found
+PATH="[workspace]/rustup/toolchains/1.98.1-x86_64-unknown-linux-gnu/bin/:$PATH" .tools/bin/cargo-deny --manifest-path clients/Cargo.toml --locked check
+error[vulnerability]: A message with an unknown header field can cut a program off from D-Bus
+    ┌─ [workspace]/repo/clients/Cargo.lock:120:1
+    │
+120 │ zbus 5.13.2 registry+https://github.com/rust-lang/crates.io-index
+    │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ security vulnerability detected
+    │
+    ├ ID: RUSTSEC-2026-0724
+    ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2026-0724
+    ├ Affected versions of `zbus` stop reading from the connection when a message's header has a field
+      with a code that they don't know. The D-Bus specification requires such fields to be ignored.
+
+      A single message from any peer that may send messages to a program can thus cut the program off
+      from the bus. A service keeps its name on the bus but answers no more calls, and a client's pending
+      and later calls fail. On a system bus, any local user can do this to a service, even if the service
+      runs as root.
+
+      The bus has to pass such fields on for this to happen, as dbus-broker and dbus-daemon before 1.13
+      do. Versions before 5.19.1 also stop reading at a header with an unknown flag, which current
+      versions of dbus-daemon pass on too.
+
+      The flaw was corrected by ignoring such fields. A service that can't upgrade yet can exit when
+      `zbus::Connection::closed()` (available since zbus 5.18) returns, so that systemd restarts it.
+    ├ Announcement: https://github.com/z-galaxy/zbus/pull/2251
+    ├ 1 dependent has version requirements that preclude updating:
+    ├ freefall-linux = 0.3.1
+    ├   - zbus = '=5.13.2'
+    ├ zbus v5.13.2
+      └── freefall-linux v0.3.1
+
+advisories FAILED, bans ok, licenses ok, sources ok
+make: *** [Makefile:315: ci-deps] Error 1

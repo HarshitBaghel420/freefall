@@ -1,0 +1,27 @@
+Selected output with paths and long command details removed
+E   subprocess.TimeoutExpired: Command '['bash', '-c', 'open -a Safari \'http://127.0.0.1:8080/search.html?q=pancakes\' && for _ in $(s
+E   AssertionError: share my my my my my my my my my my my m
+E   assert (1370072.2554691 - 1370065.1813446) < 1.0
+E   AssertionError: ('cmd.exe', 'Freefall needs its Python environment and Windows client.
+FAILED tests/test_e2e_suite.py::test_open_url_fails_the_step_when_safari_never_shows_the_page
+FAILED tests/test_install_script.py::test_linux_refuses_an_install_target_that_is_a_directory[True]
+FAILED tests/test_share_personal_data_asks.py::test_long_inputs_stay_fast - A...
+FAILED tests/test_windows_msi_installer.py::test_the_freefall_launcher_hands_every_argument_on_whole
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[Open my Projects folder-~/Projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open the projects folder.-~/Projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[please open PROJECTS folder-~/Projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my Side Projects folder-~/side projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my Invoices folder-Invoices]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my notes folder-notes]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my elsewhere folder-elsewhere]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my Downloads folder-Downloads]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open the Applications folder-Applications]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my Safari-Safari]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my Projects-Projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open ../Projects folder-../Projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open Projects/.. folder-Projects/..]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open side/projects folder-side/projects]
+ERROR tests/test_instant.py::test_open_folder_phrase_names_a_folder_of_home[open my .ssh folder-.ssh]
+ERROR tests/test_instant.py::test_open_my_projects_folder_runs_without_the_planner[macos-open "~/Projects"]
+ERROR tests/test_instant.py::test_open_my_projects_folder_runs_without_the_planner[windows-open "Projects"]
+4 failed, 12705 passed, 175 skipped, 1 deselected, 17 errors in 2582.97s (0:43:02)

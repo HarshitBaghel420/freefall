@@ -1,0 +1,11 @@
+Compiling freefall-windows v0.3.1 ([local path and remainder redacted]
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 14.39s
+     Running unittests src\lib.rs ([local path and remainder redacted]
+
+running 4 tests
+test keys::tests::verified_typing_accepts_search_only_after_start_on_other_drives ... ok
+test keys::tests::verified_typing_accepts_store_notepad_on_other_drives ... ok
+test keys::tests::verified_typing_accepts_system_notepad_on_other_drives ... ok
+test keys::tests::verified_typing_rejects_lookalike_roots ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 140 filtered out; finished in 0.01s

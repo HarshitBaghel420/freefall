@@ -1,0 +1,283 @@
+Compiling freefall-pycompat v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-protocol v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-lines v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-gate v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-client-core v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-windows v0.3.1 ([local path and remainder redacted]
+   Compiling freefall-linux v0.3.1 ([local path and remainder redacted]
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 55.90s
+     Running unittests src\lib.rs ([local path and remainder redacted]
+
+running 99 tests
+test disclosure::tests::an_older_brain_that_does_not_say_is_named_as_unknown ... ok
+test disclosure::tests::a_brain_on_another_machine_is_a_recipient ... ok
+test disclosure::tests::specs_name_their_company_like_the_app ... ok
+test disclosure::tests::a_key_in_the_shell_shows_up_as_a_named_company ... ok
+test disclosure::tests::self_hosted_servers_are_named_only_off_this_computer ... ok
+test disclosure::tests::recipients_are_the_companies_the_line_names ... ok
+test disclosure::tests::offline_jobs_and_local_voice_are_not_named ... ok
+test lines::tests::parses_open ... ok
+test lines::tests::key_aliases_match_the_brain ... ok
+test consent::tests::no_answer_or_a_no_sends_nothing_and_remembers_nothing ... ok
+test lines::tests::parses_the_demo_script_and_elements ... ok
+test lines::tests::reads_lines_as_models_write_them ... ok
+test lines::tests::reads_key_names_as_the_brain_does ... ok
+test lines::tests::unknown_key_names_are_not_mapped ... ok
+test lines::tests::rejects_malformed_lines ... ok
+test media::tests::round_trip_matches_python_struct_layout ... ok
+test owner::tests::another_program_on_the_port_moves_our_brain_to_the_next_free_one ... ok
+test owner::tests::random_hex_is_fresh_and_long_enough_for_the_brain ... ok
+test owner::tests::proofs_are_the_brains_proofs ... ok
+test owner::tests::sha256_and_hmac_match_the_standard_vectors ... ok
+test plan::tests::a_stop_lets_go_where_the_button_went_down ... ok
+test plan::tests::coordinate_free_lines_can_be_planned_without_a_frame ... ok
+test plan::tests::held_keys_carry_the_names_the_brain_reads ... ok
+test plan::tests::maps_frame_pixels_into_the_region ... ok
+test plan::tests::held_tracks_holds_and_releases_in_reverse ... ok
+test plan::tests::plans_clicks_combos_and_text ... ok
+test plan::tests::scroll_pixels_become_signed_lines_like_the_other_planners ... ok
+test privacy::tests::a_vault_under_another_window_is_hidden_only_where_it_shows ... ok
+test privacy::tests::black_out_clears_every_pixel_of_a_hidden_window ... ok
+test consent::tests::the_sharing_line_comes_after_the_yes_only ... ok
+test privacy::tests::dialog_text_is_capped_and_an_empty_inner_dialog_keeps_the_outer_one ... ok
+test privacy::tests::frame_guard_latches_on_a_foreign_frame_or_pid_reuse ... ok
+test privacy::tests::full_screen_is_the_default_scope_and_captures_the_display ... ok
+test privacy::tests::elements_in_a_dialog_carry_its_title_and_text ... ok
+test privacy::tests::empty_controls_do_not_count_toward_the_element_limit ... ok
+test privacy::tests::non_positive_bounds_skip_the_node_but_keep_visible_children ... ok
+test privacy::tests::password_managers_are_known_by_process_name_or_system_title ... ok
+test privacy::tests::element_table_holds_only_the_target_and_lists_password_fields_by_role_and_frame_only ... ok
+test privacy::tests::only_the_visible_part_of_a_vault_is_hidden ... ok
+test privacy::tests::other_apps_names_never_reach_the_wire ... ok
+test privacy::tests::private_display_follows_the_top_window_of_the_bound_instance ... ok
+test privacy::tests::private_mode_crops_to_the_target_and_fails_closed ... ok
+test privacy::tests::the_focused_element_is_named_by_role_and_name_never_by_value ... ok
+test privacy::tests::private_mode_target_vaults_are_covered_only_by_the_targets_own_windows ... ok
+test privacy::tests::the_gate_rows_hold_what_the_read_listed_before_out_of_view_was_left_out ... ok
+test privacy::tests::the_gate_rows_never_name_a_password_field_or_another_app ... ok
+test privacy::tests::typing_lands_in_a_password_field_when_it_has_focus_or_was_clicked ... ok
+test runner::tests::a_brain_that_serves_another_freefall_is_named_plainly ... ok
+test runner::tests::a_dry_run_result_says_nothing_reached_the_app ... ok
+test runner::tests::a_repeated_text_or_private_is_refused_not_dropped ... ok
+test runner::tests::desktop_refuses_missing_owner_and_automatic_consent ... ok
+test runner::tests::dry_run_is_the_default_and_drive_is_refused ... ok
+test runner::tests::linux_private_mode_starts_on_display_one_while_no_window_is_painted ... ok
+test runner::tests::linux_and_windows_start_private_mode_on_the_apps_display ... ok
+test runner::tests::a_refused_request_ends_at_once_with_the_brains_words ... ok
+test runner::tests::log_lines_prefix_each_line_and_count_repeats ... ok
+test runner::tests::nothing_the_brain_sends_before_its_proof_is_acted_on ... ok
+test runner::tests::a_session_with_an_owner_token_needs_the_brains_matching_proof ... ok
+test runner::tests::yes_is_a_flag ... ok
+test runner::tests::refresh_only_while_the_task_is_pending ... ok
+test safety::tests::agent_input_is_ignored_and_user_input_interrupts ... ok
+test safety::tests::escape_twice_within_a_second_kills ... ok
+test session::tests::a_refusal_hint_needs_one_unambiguous_input_family ... ok
+test safety::tests::modes_gate_commands ... ok
+test session::tests::start_with_a_passed_deadline_returns_an_error ... ok
+test runner::tests::no_extra_frame_for_finished_refused_or_simulated_actions ... ok
+test consent::tests::yes_on_the_command_line_accepts_without_asking_and_is_kept ... ok
+test session::tests::start_with_the_longest_timeout_does_not_overflow ... ok
+test transport::tests::a_huge_timeout_does_not_overflow ... ok
+test runner::tests::a_bare_launch_connects_and_sends_no_frame ... ok
+test runner::tests::background_refresh_follows_the_last_action_and_keeps_the_regular_check ... ok
+test consent::tests::everything_local_still_needs_the_first_yes ... ok
+test transport::tests::connect_never_tries_a_list_with_a_non_loopback_address ... ok
+test transport::tests::a_clean_end_of_stream_reads_as_zero_bytes ... ok
+test transport::tests::order_loopback_addrs_prefers_ipv4_before_ipv6 ... ok
+test transport::tests::the_reader_queue_is_bounded ... ok
+test transport::tests::a_reader_that_stops_without_a_word_is_an_error_not_a_clean_end ... ok
+test transport::tests::a_reader_error_is_never_mistaken_for_a_timeout ... ok
+test transport::tests::a_plain_http_answer_names_the_likely_port_owner ... ok
+test transport::tests::ws_brain_that_goes_away_reads_as_closed_or_error ... ok
+test transport::tests::ws_connect_handles_a_huge_timeout ... ok
+test runner::tests::a_missing_model_key_is_named_before_the_consent_question_and_the_run_goes_on ... ok
+test typed::tests::other_text_is_left_alone ... ok
+test typed::tests::type_lines_keep_only_their_length ... ok
+test consent::tests::a_corrupt_consent_file_asks_again_and_is_replaced ... ok
+test transport::tests::only_loopback_brains ... ok
+test transport::tests::localhost_connects_to_ipv4_only_brain ... ok
+test consent::tests::enter_accepts_once_per_recipient_set_and_a_new_company_asks_again ... ok
+test runner::tests::a_real_run_names_the_recipients_and_waits_for_a_yes_before_the_first_frame ... ok
+test session::tests::start_with_a_silent_brain_returns_an_error_after_its_timeout ... ok
+test transport::tests::ws_never_polls_with_a_socket_read_timeout ... ok
+test runner::tests::nothing_read_during_the_consent_question_is_acted_on_before_the_yes ... ok
+test transport::tests::ws_messages_survive_many_short_timeouts ... ok
+test transport::tests::ws_a_zero_timeout_still_reads_what_the_brain_already_sent ... ok
+test consent::tests::a_slow_answer_keeps_calling_idle_until_it_comes ... ok
+test transport::tests::ws_timeout_waits_about_as_long_as_asked ... ok
+test owner::tests::the_probe_tells_a_freefall_brain_from_another_program_and_an_empty_port ... ok
+test transport::tests::connect_falls_back_across_loopback_addresses ... ok
+test runner::tests::pings_during_a_long_consent_question_keep_the_session_open ... ok
+
+test result: ok. 99 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.16s
+
+     Running tests\brain_e2e.rs ([local path and remainder redacted]
+
+running 11 tests
+test a_bare_run_says_it_was_a_connection_check ... ok
+test the_runner_stops_on_escape_twice_from_the_monitor ... ok
+test a_brain_this_launch_did_not_start_is_named_unverified ... ok
+test runner_distinguishes_a_connection_check_from_an_unfinished_request ... ok
+test the_brain_this_launch_started_proves_its_owner_token_before_any_frame ... ok
+test dry_run_demo_with_the_real_brain_posts_nothing ... ok
+test runner_takes_the_largest_seconds_without_overflowing ... ok
+test a_refused_first_capture_leaves_a_line ... ok
+test private_background_demo_with_the_real_brain_posts_nothing ... ok
+test the_binaries_runner_finishes_the_demo ... ok
+test private_background_script_with_the_real_brain_stays_on_the_target ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.02s
+
+     Running tests\focus_report.rs ([local path and remainder redacted]
+
+running 2 tests
+test another_apps_focus_and_full_screen_sessions_report_nothing ... ok
+test the_focused_element_reaches_the_brain_by_role_and_name_on_change ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.96s
+
+     Running tests\keyless_instant.rs ([local path and remainder redacted]
+
+running 2 tests
+test a_keyless_planner_request_still_ends_with_the_brains_key_error ... ok
+test a_keyless_instant_command_still_runs_on_windows_and_linux_after_the_key_fix ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.84s
+
+     Running tests\session_fake.rs ([local path and remainder redacted]
+
+running 40 tests
+test a_focus_read_that_fails_counts_as_a_password_field ... ok
+test a_password_manager_that_opens_during_the_grab_is_hidden_too ... ok
+test a_confirmed_type_into_a_password_row_focuses_it_and_types_keys_in_drive ... ok
+test a_password_field_is_listed_by_role_and_frame_and_never_typed_into_without_a_yes ... ok
+test a_tab_then_more_text_in_one_line_needs_a_yes ... ok
+test client_state_never_names_another_app ... ok
+test background_refuses_focus_stealing_element_lines_and_says_why ... ok
+test commands_inherit_the_batch_frame_unless_they_name_their_own ... ok
+test confirmations_are_denied_and_queries_never_read_other_apps ... ok
+test dry_run_types_nothing_so_it_is_never_refused ... ok
+test each_capture_cycle_reads_the_live_display_layout ... ok
+test keyboard_and_text_commands_do_not_require_a_frame_mapping ... ok
+test frames_say_they_were_captured_after_the_inputs_before_them ... ok
+test open_is_planned_in_dry_run_and_never_leaves_the_target ... ok
+test password_manager_windows_are_hidden_from_every_frame_unless_turned_off ... ok
+test background_mode_never_takes_over_but_esc_twice_still_stops ... ok
+test background_off_target_window_refusals_get_distinct_local_hints ... ok
+test a_failed_post_releases_and_so_do_release_all_and_exit ... ok
+test private_background_session_acts_on_the_target_without_the_pointer ... ok
+test session_create_carries_the_platform ... ok
+test return_or_space_into_a_password_field_needs_a_yes ... ok
+test escape_twice_nacks_and_stops_every_later_command ... ok
+test escape_twice_releases_what_the_agent_holds ... ok
+test guide_mode_refuses_every_acting_command_and_posts_nothing ... ok
+test escape_twice_mid_batch_stops_before_the_next_command_in_any_mode ... ok
+test full_screen_dry_run_plans_and_posts_nothing ... ok
+test windows_private_session_announces_the_selected_display_before_the_first_frame ... ok
+test a_target_hidden_from_the_first_capture_is_reported_too ... ok
+test takeover_fires_while_a_batch_runs_and_the_rest_never_runs ... ok
+test unverified_drive_text_still_asks_and_stale_approval_cannot_post ... ok
+test the_runner_loop_sees_takeover_while_the_agent_holds_a_key ... ok
+test private_capture_stops_for_good_when_the_pid_is_reused ... ok
+test a_stop_mid_drag_lets_go_where_the_button_went_down ... ok
+test a_wait_holds_back_later_commands_and_the_session_stays_responsive ... ok
+test stop_cuts_a_wait_short_and_drops_what_follows ... ok
+test off_target_window_hints_stay_gated_to_exact_windows_background_post_failures ... ok
+test a_hidden_target_window_is_reported_as_a_frame_hold_until_it_is_back ... ok
+test a_click_into_a_password_field_still_counts_after_its_frame_expires ... ok
+test pointer_lines_on_an_expired_frame_fail_closed ... ok
+test keys_on_an_expired_frame_never_reach_a_password_field_even_with_a_yes ... ok
+
+test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+
+     Running tests\spec.rs ([local path and remainder redacted]
+
+running 4 tests
+test dialog_elements_match_the_shared_fixture ... ok
+test client_payloads_fit_the_spec ... ok
+test same_events_media_header_and_modes ... ok
+test every_brain_example_parses ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests\transport_timeout.rs ([local path and remainder redacted]
+
+running 1 test
+test a_brain_that_stops_reading_ends_the_send_with_a_reason ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s
+
+     Running unittests src\lib.rs ([local path and remainder redacted]
+
+running 47 tests
+test config::tests::a_percent_is_refused_with_the_fraction_to_use ... ok
+test config::tests::a_string_or_a_boolean_is_refused ... ok
+test config::tests::outside_zero_to_one_is_refused ... ok
+test deny::tests::a_command_spelled_in_escape_codes_asks ... ok
+test deny::tests::a_download_run_by_a_later_command_on_the_line_is_found ... ok
+test config::tests::zero_the_default_and_one_load ... ok
+test agent::tests::continuations_join_across_every_line_break_and_crlf ... ok
+test agent::tests::quotes_case_folding_and_later_commands_read_as_in_python ... ok
+test agent::tests::every_line_break_starts_a_command_and_continues_with_a_backslash ... ok
+test deny::tests::ansi_c_escapes_are_decoded_for_the_check ... ok
+test agent::tests::agent_commands_match_python ... ok
+test deny::tests::prose_and_reading_a_download_are_not_a_run ... ok
+test agent::tests::stays_fast_at_the_type_cap ... ok
+test deny::tests::powershell_and_cmd_spellings_are_denied ... ok
+test deny::tests::more_windows_spellings_are_denied_and_regex_anchors_are_not ... ok
+test deny::tests::the_legacy_reading_keeps_340s_case_esac_and_arithmetic ... ok
+test deny::tests::start_after_at_assignment_cmd_keywords_and_marks_inside_a_word_is_denied ... ok
+test deny::tests::long_whitespace_after_a_pipe_or_windows_shell_name_finishes_like_python ... ok
+test deny::tests::a_nul_cuts_the_ansi_c_string_as_in_bash ... ok
+test deny::tests::installer_one_liners_and_hidden_shell_spellings_are_denied ... ok
+test deny::tests::round_three_spellings_are_denied ... ok
+test deny::tests::empty_and_nested_substitutions_and_cmd_flow_are_denied ... ok
+test deny::tests::a_fetch_piped_into_a_shell_at_any_path_is_denied ... ok
+test keys::tests::client_names_become_gate_names ... ok
+test deny::tests::a_fetch_run_by_an_interpreter_or_another_shell_spelling_is_denied ... ok
+test deny::tests::denies_what_the_python_docstring_names ... ok
+test rules::tests::a_windows_brains_forward_delete_is_the_mac_delete_key ... ok
+test deny::tests::shell_substitutions_power_and_key_commands_are_denied ... ok
+test deny::tests::a_command_word_ends_only_at_a_separator_or_before_a_path ... ok
+test rules::tests::backspace_in_a_text_input_runs ... ok
+test rules::tests::combos_on_each_platform ... ok
+test rules::tests::confirmations_off_still_asks_before_closing ... ok
+test deny::tests::windows_deny_variants ... ok
+test rules::tests::closes_reads_held_keys_and_typed_chords ... ok
+test deny::tests::windows_deny_variants_round_two ... ok
+test deny::tests::the_ansi_c_scanner_reads_strings_as_bash_does ... ok
+test rules::tests::control_m_j_and_o_are_focus_keys_like_return ... ok
+test rules::tests::delete_outside_a_text_input_asks ... ok
+test rules::tests::quit_and_close_keys_always_ask ... ok
+test rules::tests::reported_held_names_are_gate_names ... ok
+test rules::tests::held_keys_make_chords_and_note_ran_tracks_them ... ok
+test rules::tests::text_rules_join_continuations_and_gate_agent_commands ... ok
+test rules::tests::ansi_c_strings_in_substitutions_never_run_unseen ... ok
+test deny::tests::interpreter_and_windows_spellings_finish_at_the_cap ... FAILED
+test rules::tests::changes_to_microsoft_defender_ask_on_windows_only ... ok
+test deny::tests::a_decoy_quote_before_case_esac_or_dollar_paren_paren_hides_no_command ... ok
+test deny::tests::the_slowest_known_inputs_finish_like_python ... FAILED
+
+failures:
+
+---- deny::tests::interpreter_and_windows_spellings_finish_at_the_cap stdout ----
+"curl x | python3 ": Ok(false) in 1.3378394s
+
+thread 'deny::tests::interpreter_and_windows_spellings_finish_at_the_cap' (27548) panicked at brain\gate\src\deny.rs:2147:13:
+"curl x | python3 ": 1.3378539s
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- deny::tests::the_slowest_known_inputs_finish_like_python stdout ----
+"sh$(" x 2000 chars: Ok(false) in 5.913556s
+
+thread 'deny::tests::the_slowest_known_inputs_finish_like_python' (30924) panicked at brain\gate\src\deny.rs:2039:13:
+5.913577s
+
+
+failures:
+    deny::tests::interpreter_and_windows_spellings_finish_at_the_cap
+    deny::tests::the_slowest_known_inputs_finish_like_python
+
+test result: FAILED. 45 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.83s
+
+error: test failed, to rerun pass `-p freefall-gate --lib`
