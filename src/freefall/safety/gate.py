@@ -649,8 +649,11 @@ _WIN_COMMAND = r"""
 # back never finds a match, and backtracking through a long run of U+2028
 # after `powershell` took 44 ms at the type cap.
 _WIN_GAP = r"""(?:[\s,;=]++|(?=/\w+\s))"""
+# Only the last break in a run of blank lines needs the command check.
+# Earlier breaks reach exactly the same command through the trailing \s*+.
+# Starting there too would rescan the rest of the run for each newline.
 WINDOWS_DENY_COMMAND = re.compile(
-    r"""(?:^|[;&|({'\r\n"]|\b(?:cmd|powershell|pwsh)(?:\.exe)?"""
+    r"""(?:^|[;&|({'"]|[\r\n](?![ \t]*+[\r\n])|\b(?:cmd|powershell|pwsh)(?:\.exe)?"""
     + _WIN_GAP
     + r"""(?:(?![/-](?:cmd|powershell|pwsh)\b|"""
     + _WIN_COMMAND
