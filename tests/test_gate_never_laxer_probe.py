@@ -87,6 +87,7 @@ def test_cut_modes_preserve_literal_and_escaped_nul_readings(body):
     assert normalize_for_deny(text) == mains_normalize_for_deny(text)
 
 
+@pytest.mark.timeout_s(300)
 def test_normalize_for_deny_reads_every_text_as_mains_seven_readings(texts):
     # Main's seven readings are still read as main joined them: public #3205
     # added readings of command substitutions (substitution_reading) in
