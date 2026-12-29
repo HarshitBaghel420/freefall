@@ -1,0 +1,5 @@
+running 1 test
+"sh$(" x 2000 chars: Ok(false) in 7.4266025s
+test deny::tests::the_slowest_known_inputs_finish_like_python ... FAILED
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 46 filtered out; finished in 7.46s
+Exit code 101

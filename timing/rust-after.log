@@ -1,0 +1,11 @@
+running 1 test
+"sh$(" x 2000 chars: Ok(false) in 311.536ms
+"sh $(" x 2000 chars: Ok(false) in 15µs
+"curl " x 2000 chars: Ok(false) in 66.6182ms
+"eval $(x " x 2000 chars: Ok(false) in 24.8µs
+"$($($(sh " x 2000 chars: Ok(false) in 6.8µs
+"sh$(é" x 2000 chars: Ok(false) in 15.1µs
+"curl x | +spaces" x 2000 chars: Ok(false) in 56.9745ms
+test deny::tests::the_slowest_known_inputs_finish_like_python ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 46 filtered out; finished in 0.44s
+Exit code 0

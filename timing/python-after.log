@@ -1,0 +1,25 @@
+collecting ... collected 11 items
+tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap PASSED [  9%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0] PASSED [ 18%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1] PASSED [ 27%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2] PASSED [ 36%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3] PASSED [ 45%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4] PASSED [ 54%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5] PASSED [ 63%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6] PASSED [ 72%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7] PASSED [ 81%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8] PASSED [ 90%]
+tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9] PASSED [100%]
+28.25s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2]
+23.12s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3]
+22.56s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4]
+21.53s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9]
+19.24s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5]
+18.73s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1]
+18.07s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6]
+17.51s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8]
+15.54s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7]
+13.60s call     tests/test_prior_sweep_aifyady7.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0]
+0.45s setup    tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap
+======================= 11 passed in 200.88s (0:03:20) ========================
+Exit code 0

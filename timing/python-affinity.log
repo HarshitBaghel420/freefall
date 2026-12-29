@@ -1,0 +1,25 @@
+collecting ... collected 11 items
+tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap PASSED [  9%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0] PASSED [ 18%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1] PASSED [ 27%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2] PASSED [ 36%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3] PASSED [ 45%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4] PASSED [ 54%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5] PASSED [ 63%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6] PASSED [ 72%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7] PASSED [ 81%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8] PASSED [ 90%]
+tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9] PASSED [100%]
+14.86s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4]
+12.05s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2]
+11.75s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1]
+11.10s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5]
+10.88s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3]
+10.36s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7]
+10.28s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9]
+9.96s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8]
+6.65s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6]
+6.42s call     tests/test_prior_sweep_1lycrbru.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0]
+0.57s setup    tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap
+======================= 11 passed in 106.13s (0:01:46) ========================
+Exit code 0

@@ -1,0 +1,30 @@
+collecting ... collected 11 items
+tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap PASSED [  9%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0] PASSED [ 18%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1] FAILED [ 27%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2] FAILED [ 36%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3] FAILED [ 45%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4] FAILED [ 54%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5] FAILED [ 63%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6] PASSED [ 72%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7] PASSED [ 81%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8] PASSED [ 90%]
+tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9] PASSED [100%]
+E   AssertionError: deny 'curl x | ' + '|$(a': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | env' + '|$(a': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | python3' + "`$'": over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | pwsh' + "`$'": over 10.0 ms at the cap
+E   AssertionError: deny 'curl x' + '|$(a': over 10.0 ms at the cap
+32.98s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3]
+32.06s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1]
+31.20s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2]
+27.43s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4]
+27.24s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5]
+27.21s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8]
+20.27s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9]
+18.99s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6]
+18.50s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0]
+16.13s call     tests/test_prior_sweep_sdou3hdo.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7]
+0.53s call     tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap
+=================== 5 failed, 6 passed in 255.50s (0:04:15) ===================
+Exit code 1

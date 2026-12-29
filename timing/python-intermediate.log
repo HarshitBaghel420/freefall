@@ -1,0 +1,31 @@
+collecting ... collected 11 items
+tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap PASSED [  9%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0] PASSED [ 18%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1] FAILED [ 27%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2] FAILED [ 36%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3] FAILED [ 45%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4] FAILED [ 54%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5] FAILED [ 63%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6] PASSED [ 72%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7] FAILED [ 81%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8] PASSED [ 90%]
+tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9] PASSED [100%]
+E   AssertionError: deny 'curl x | ' + '|$(a': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | env' + '|$(a': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | python3' + "$'\\x41": over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | pwsh' + "$'\\x41": over 10.0 ms at the cap
+E   AssertionError: deny 'curl x' + '|$(a': over 10.0 ms at the cap
+E   AssertionError: windows 'powershell' + '/c "^': over 10.0 ms at the cap
+68.22s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2]
+65.16s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4]
+50.68s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1]
+45.74s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3]
+41.88s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7]
+40.63s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5]
+33.34s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9]
+27.30s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8]
+22.13s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6]
+17.94s call     tests/test_prior_sweep_ltb5m8qg.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0]
+0.39s call     tests/test_safety_tasks_capture.py::test_downloaded_script_check_stays_fast_at_the_type_cap
+=================== 6 failed, 5 passed in 417.60s (0:06:57) ===================
+Exit code 1
