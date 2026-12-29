@@ -1,0 +1,7 @@
+running 2 tests
+test deny::tests::interpreter_and_windows_spellings_finish_at_the_cap ... ok
+test deny::tests::the_slowest_known_inputs_finish_like_python ... FAILED
+"sh$(" x 2000 chars: Ok(false) in 10.6638866s
+10.6639432s
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 45 filtered out; finished in 12.69s
+Exit code 101
