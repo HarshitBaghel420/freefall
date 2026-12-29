@@ -1,0 +1,21 @@
+E   AssertionError: windows '' + "'/": over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | ' + 'a/': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | env' + 'a/': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | python3' + 'a/': over 10.0 ms at the cap
+E   AssertionError: deny 'curl x | pwsh' + 'a/': over 10.0 ms at the cap
+E   AssertionError: windows 'curl x' + '( ': over 10.0 ms at the cap
+E   AssertionError: windows 'cmd /c ' + '/': over 10.0 ms at the cap
+E   AssertionError: windows 'powershell' + "'/": over 10.0 ms at the cap
+E   AssertionError: deny "$'" + '$(a': over 10.0 ms at the cap
+E   AssertionError: deny "echo $'" + '$(': over 10.0 ms at the cap
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[0]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[1]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[2]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[3]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[4]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[5]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[6]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[7]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[8]
+FAILED tests/test_gate_backtracking.py::test_every_deny_pattern_stays_linear_on_adversarial_repeats[9]
+10 failed, 12734 passed, 175 skipped in 3629.44s (1:00:29)
