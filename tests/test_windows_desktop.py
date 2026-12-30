@@ -111,7 +111,11 @@ def test_panel_demo_and_stop(monkeypatch, tmp_path):
 
     if not (window.ROOT / "clients/target/debug/freefall-windows.exe").exists():
         pytest.skip("build the Windows client first")
-    monkeypatch.setattr(window, "preferences", lambda: QSettings(str(tmp_path / "prefs.ini"), QSettings.IniFormat))
+    # An empty settings file inherits the user's configured planner.
+    # The offline panel test must always exercise the built-in demo.
+    prefs = QSettings(str(tmp_path / "prefs.ini"), QSettings.IniFormat)
+    prefs.setValue("provider", "fake:demo")
+    monkeypatch.setattr(window, "preferences", lambda: prefs)
     monkeypatch.setattr(window.Panel, "shortcuts", lambda self: None)
     app = QApplication.instance() or QApplication([])
     app.setQuitOnLastWindowClosed(False)
