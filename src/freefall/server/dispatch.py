@@ -235,7 +235,9 @@ class WireGate(SafetyGate):
     def mouse_held(self, held=()):
         return super().mouse_held(set(held) | self.reported_held())
 
-    async def _checked(self, cmd, v, frame, context, under, targets, held, allow_fast, app, screen=(), focus=()):
+    async def _checked(
+        self, cmd, v, frame, context, under, targets, held, allow_fast, app, screen=(), focus=(), *, stale=False
+    ):
         # The local keyword checker reads the whole task for untargeted
         # commands. "Send an email" should not make opening Start a send.
         # Match only keys::is_start_key on Windows. Still score the actual
@@ -243,6 +245,7 @@ class WireGate(SafetyGate):
         if (
             v is None
             and allow_fast
+            and not stale
             and self.fast_path
             and self.live
             and self.confirmations
@@ -254,7 +257,9 @@ class WireGate(SafetyGate):
             and getattr(self.s, "drive_navigation", False) is True
         ):
             context = ""
-        return await super()._checked(cmd, v, frame, context, under, targets, held, allow_fast, app, screen, focus)
+        return await super()._checked(
+            cmd, v, frame, context, under, targets, held, allow_fast, app, screen, focus, stale=stale
+        )
 
     asked_cmd = None  # the last command the user was asked about
 

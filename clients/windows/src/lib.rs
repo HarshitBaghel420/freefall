@@ -165,6 +165,7 @@ fn desktop(args: &[String]) -> Result<(), String> {
         user_events: Box::new(move || monitor.drain()),
         consent: Some(Gate::new(None, false, Box::new(ask))),
         owner_token: Some(token),
+        window_changed: None,
     };
     runner::run_desktop(CLIENT_NAME, &a, backends, hooks, |line| println!("{line}"))
 }

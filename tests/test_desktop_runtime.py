@@ -111,6 +111,7 @@ def test_drive_task_approval_expires_and_never_approves_a_sensitive_step(tmp_pat
                 setattr(s, key, original)
             assert (await gate.assess(step, context=spec.text, held=["control"])).action == "confirm"
             assert (await gate.assess(step, context=spec.text, allow_fast=False)).action == "confirm"
+            assert (await gate.assess(step, context=spec.text, stale=True)).action == "confirm"
             s.state["held"] = ["alt"]
             assert await assess("press win") == "confirm"
             s.state["held"] = []
